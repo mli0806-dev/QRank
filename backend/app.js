@@ -54,6 +54,7 @@ app.use(require('./routes/courses'));
 app.use(require('./routes/users'));
 app.use(require('./routes/competitions'));
 app.use(require('./routes/leaderboard'));
+app.use(require('./routes/apillion'));
 
 app.use((req, res) => {
     if (req.path.startsWith("/api/")) {

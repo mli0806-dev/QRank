@@ -16,6 +16,7 @@ function injectHeaderFooter() {
                     <li><a class="tabitems" href="/courses/">Courses</a></li>
                     <li><a class="tabitems" href="/problems/">Problem Sets</a></li>
                     <li><a class="tabitems" href="/competitions/">Competitions</a></li>
+                    <li><a class="tabitems" href="/apillion/">APillion</a></li>
                     <li><a class="tabitems" href="/rankings/">Rankings</a></li>
                     <li><a class="tabitems" href="/about/">About Us</a></li>
                     <li><a class="tabitems" href="/contribute/">Contribute</a></li>
