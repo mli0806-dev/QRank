@@ -1,0 +1,1777 @@
+[
+  {
+    "id": "noble-gases",
+    "category": "AP Chemistry",
+    "text": "Name a noble gas.",
+    "common": ["Helium|he", "Neon|ne"],
+    "known": ["Argon|ar"],
+    "rare": ["Krypton|kr"],
+    "deepcut": ["Xenon|xe", "Radon|rn"],
+    "perfect": ["Oganesson|og"]
+  },
+  {
+    "id": "cell-organelles",
+    "category": "AP Biology",
+    "text": "Name an organelle or structure found in a eukaryotic cell.",
+    "common": ["Nucleus", "Mitochondria|mitochondrion", "Cell Membrane|plasma membrane"],
+    "known": ["Ribosome|ribosomes", "Golgi apparatus|golgi body|golgi complex", "Chloroplast", "Cell Wall"],
+    "rare": ["Endoplasmic reticulum|er|smooth er|rough er|smooth endoplasmic reticulum|rough endoplasmic reticulum", "Lysosome", "Vacuole|central vacuole"],
+    "deepcut": ["Cytoskeleton", "Nucleolus", "Vesicle", "Flagellum|flagella", "Cilia|cilium"],
+    "perfect": ["Peroxisome", "Centriole", "Centrosome", "Nuclear Envelope|nuclear membrane"]
+  },
+  {
+    "id": "amino-acids",
+    "category": "AP Biology",
+    "text": "Name one of the 20 standard amino acids.",
+    "common": ["Glycine|gly", "Alanine|ala"],
+    "known": ["Valine|val", "Leucine|leu", "Isoleucine|ile"],
+    "rare": ["Serine|ser", "Threonine|thr", "Cysteine|cys", "Methionine|met", "Proline|pro"],
+    "deepcut": ["Phenylalanine|phe", "Tyrosine|tyr", "Asparagine|asn", "Glutamine|gln", "Aspartate|asp|aspartic acid", "Glutamate|glu|glutamic acid", "Lysine|lys"],
+    "perfect": ["Arginine|arg", "Histidine|his", "Tryptophan|trp"]
+  },
+  {
+    "id": "bill-of-rights",
+    "category": "AP US Government",
+    "text": "Name one of the first ten amendments to the US Constitution (the Bill of Rights) by number.",
+    "common": ["1st Amendment|1|first|first amendment|1st", "2nd Amendment|2|second|second amendment|2nd"],
+    "known": ["4th Amendment|4|fourth|fourth amendment|4th", "5th Amendment|5|fifth|fifth amendment|5th"],
+    "rare": ["6th Amendment|6|sixth|sixth amendment|6th", "8th Amendment|8|eighth|eighth amendment|8th"],
+    "deepcut": ["9th Amendment|9|ninth|ninth amendment|9th", "10th Amendment|10|tenth|tenth amendment|10th"],
+    "perfect": ["3rd Amendment|3|third|third amendment|3rd", "7th Amendment|7|seventh|seventh amendment|7th"]
+  },
+  {
+    "id": "scotus-cases",
+    "category": "AP US Government",
+    "text": "Name one of the 15 required Supreme Court cases in AP US Government.",
+    "common": ["Brown v. Board of Education|brown v board|brown v board of education|brown", "Roe v. Wade|roe v wade|roe"],
+    "known": ["Marbury v. Madison|marbury v madison|marbury", "McCulloch v. Maryland|mcculloch v maryland|mcculloch", "Gideon v. Wainwright|gideon v wainwright|gideon"],
+    "rare": ["Tinker v. Des Moines|tinker v des moines|tinker", "Schenck v. United States|schenck v united states|schenck v us|schenck", "Citizens United v. FEC|citizens united v fec|citizens united"],
+    "deepcut": ["Engel v. Vitale|engel v vitale|engel", "New York Times v. United States|new york times v us|nyt v us|new york times co v united states|pentagon papers case", "United States v. Lopez|us v lopez|united states v lopez|lopez", "Baker v. Carr|baker v carr|baker"],
+    "perfect": ["Wisconsin v. Yoder|wisconsin v yoder|yoder", "Shaw v. Reno|shaw v reno|shaw", "McDonald v. Chicago|mcdonald v chicago|mcdonald"]
+  },
+  {
+    "id": "new-deal",
+    "category": "APUSH",
+    "text": "Name a New Deal program, agency, or law.",
+    "common": ["Social Security Administration|ssa|social security|social security act", "Federal Deposit Insurance Corporation|fdic"],
+    "known": ["Works Progress Administration|wpa|works projects administration", "Civilian Conservation Corps|ccc", "Tennessee Valley Authority|tva"],
+    "rare": ["Securities and Exchange Commission|sec", "Agricultural Adjustment Administration|aaa|agricultural adjustment act", "National Recovery Administration|nra|national industrial recovery act|nira"],
+    "deepcut": ["Federal Housing Administration|fha", "Public Works Administration|pwa", "Wagner Act|national labor relations act|nlra", "Glass-Steagall Act|glass steagall|banking act of 1933"],
+    "perfect": ["Rural Electrification Administration|rea", "Fair Labor Standards Act|flsa", "Civil Works Administration|cwa", "Home Owners Loan Corporation|holc", "Emergency Banking Act|emergency banking relief act"]
+  },
+  {
+    "id": "civil-war-battles",
+    "category": "APUSH",
+    "text": "Name a Civil War battle.",
+    "common": ["Gettysburg|battle of gettysburg", "Antietam|battle of antietam|sharpsburg", "Fort Sumter|battle of fort sumter"],
+    "known": ["Bull Run|battle of bull run|manassas|first bull run|second bull run", "Shiloh|battle of shiloh", "Vicksburg|battle of vicksburg|siege of vicksburg"],
+    "rare": ["Fredericksburg|battle of fredericksburg", "Chancellorsville|battle of chancellorsville", "Atlanta|battle of atlanta|siege of atlanta"],
+    "deepcut": ["Chattanooga|battle of chattanooga", "Chickamauga|battle of chickamauga", "Petersburg|siege of petersburg", "Appomattox|appomattox court house|battle of appomattox"],
+    "perfect": ["Cold Harbor|battle of cold harbor", "Spotsylvania|battle of spotsylvania|spotsylvania court house", "The Wilderness|battle of the wilderness|wilderness", "Fort Wagner|battle of fort wagner|second battle of fort wagner", "Franklin|battle of franklin", "Nashville|battle of nashville"]
+  },
+  {
+    "id": "polyatomic-ions",
+    "category": "AP Chemistry",
+    "text": "Name a polyatomic ion.",
+    "common": ["Hydroxide|oh", "Nitrate|no3", "Sulfate|so4"],
+    "known": ["Carbonate|co3", "Ammonium|nh4", "Phosphate|po4"],
+    "rare": ["Acetate|ch3coo|c2h3o2", "Bicarbonate|hco3|hydrogen carbonate", "Nitrite|no2", "Sulfite|so3"],
+    "deepcut": ["Permanganate|mno4", "Chromate|cro4", "Dichromate|cr2o7", "Cyanide|cn", "Hypochlorite|clo"],
+    "perfect": ["Perchlorate|clo4", "Chlorate|clo3", "Chlorite|clo2", "Thiosulfate|s2o3", "Oxalate|c2o4", "Peroxide"]
+  },
+  {
+    "id": "ap-psych-theorists",
+    "category": "AP Psychology",
+    "text": "Name a psychologist studied in AP Psychology.",
+    "common": ["Sigmund Freud|freud", "B.F. Skinner|skinner|b f skinner", "Ivan Pavlov|pavlov"],
+    "known": ["Jean Piaget|piaget", "Abraham Maslow|maslow", "Stanley Milgram|milgram", "Albert Bandura|bandura"],
+    "rare": ["Erik Erikson|erikson", "Carl Rogers|rogers", "Philip Zimbardo|zimbardo", "John B. Watson|watson|john watson"],
+    "deepcut": ["Lev Vygotsky|vygotsky", "Lawrence Kohlberg|kohlberg", "Harry Harlow|harlow", "Carl Jung|jung", "Elizabeth Loftus|loftus", "Solomon Asch|asch"],
+    "perfect": ["Mary Ainsworth|ainsworth", "Hermann Ebbinghaus|ebbinghaus", "Wilhelm Wundt|wundt", "William James", "Martin Seligman|seligman", "Noam Chomsky|chomsky", "Edward Thorndike|thorndike", "Leon Festinger|festinger", "Howard Gardner|gardner", "Alfred Adler|adler"]
+  },
+  {
+    "id": "renewable-energy",
+    "category": "AP Environmental Science",
+    "text": "Name a renewable energy source.",
+    "common": ["Solar|solar power|solar energy", "Wind|wind power|wind energy"],
+    "known": ["Hydroelectric|hydro|hydropower|hydroelectricity"],
+    "rare": ["Geothermal|geothermal energy|geothermal power", "Biomass"],
+    "deepcut": ["Tidal|tidal power|tidal energy", "Biofuels|biofuel|ethanol|biodiesel"],
+    "perfect": ["Wave|wave power|wave energy", "Ocean Thermal Energy Conversion|otec|ocean thermal", "Hydrogen Fuel Cell|hydrogen|fuel cell"]
+  },
+  {
+    "id": "non-renewable-energy",
+    "category": "AP Environmental Science",
+    "text": "Name a non-renewable energy source.",
+    "common": ["Coal", "Oil|petroleum|crude oil"],
+    "known": ["Natural Gas|methane"],
+    "rare": ["Nuclear|nuclear power|nuclear energy|nuclear fission|uranium"],
+    "deepcut": ["Tar Sands|oil sands|bitumen"],
+    "perfect": ["Oil Shale|shale oil", "Peat", "Propane|liquefied petroleum gas|lpg"]
+  },
+  {
+    "id": "alkali-metals",
+    "category": "AP Chemistry",
+    "text": "Name an alkali metal.",
+    "common": ["Lithium|li", "Sodium|na"],
+    "known": ["Potassium|k"],
+    "rare": ["Rubidium|rb"],
+    "deepcut": ["Cesium|caesium|cs"],
+    "perfect": ["Francium|fr"]
+  },
+  {
+    "id": "chemical-bonds",
+    "category": "AP Chemistry",
+    "text": "Name a type of chemical bond or intermolecular force.",
+    "common": ["Ionic|ionic bond|ionic bonding", "Covalent|covalent bond|covalent bonding"],
+    "known": ["Hydrogen Bond|hydrogen bonding", "Metallic|metallic bond|metallic bonding"],
+    "rare": ["Polar Covalent|polar covalent bond|polar", "Nonpolar Covalent|nonpolar covalent bond|nonpolar"],
+    "deepcut": ["London Dispersion|london dispersion forces|dispersion forces|london forces", "Dipole-Dipole|dipole dipole forces", "Van der Waals|van der waals forces|van der waals bond"],
+    "perfect": ["Coordinate Covalent|dative bond|coordinate bond|dative covalent", "Ion-Dipole|ion dipole forces", "Sigma Bond|sigma", "Pi Bond|pi"]
+  },
+  {
+    "id": "mitosis-phases",
+    "category": "AP Biology",
+    "text": "Name a phase of mitosis or the cell cycle.",
+    "common": ["Prophase", "Metaphase"],
+    "known": ["Anaphase", "Telophase", "Interphase"],
+    "rare": ["Cytokinesis", "Prometaphase"],
+    "deepcut": ["S Phase|synthesis phase|synthesis", "G1 Phase|g1|gap 1"],
+    "perfect": ["G2 Phase|g2|gap 2", "G0 Phase|g0|gap 0", "M Phase|mitotic phase"]
+  },
+  {
+    "id": "kingdoms-of-life",
+    "category": "AP Biology",
+    "text": "Name a kingdom of life (five- or six-kingdom system).",
+    "common": ["Animalia|animal|animals", "Plantae|plant|plants"],
+    "known": ["Fungi|fungus"],
+    "rare": ["Protista|protist|protists"],
+    "deepcut": ["Eubacteria|bacteria"],
+    "perfect": ["Archaebacteria|archaea", "Monera"]
+  },
+  {
+    "id": "early-presidents",
+    "category": "APUSH",
+    "text": "Name one of the first five US Presidents.",
+    "common": ["George Washington|washington", "Thomas Jefferson|jefferson"],
+    "known": ["John Adams|adams", "James Madison|madison"],
+    "rare": ["James Monroe|monroe"]
+  },
+  {
+    "id": "cabinet-departments",
+    "category": "AP US Government",
+    "text": "Name a cabinet-level department in the US federal government.",
+    "common": ["Department of State|state|state department", "Department of Defense|defense|defense department"],
+    "known": ["Department of the Treasury|treasury|treasury department", "Department of Justice|justice|justice department", "Department of Homeland Security|homeland security"],
+    "rare": ["Department of Education|education|education department", "Department of the Interior|interior|interior department", "Department of Health and Human Services|hhs|health and human services"],
+    "deepcut": ["Department of Agriculture|agriculture|agriculture department|usda", "Department of Commerce|commerce|commerce department", "Department of Labor|labor|labor department", "Department of Veterans Affairs|veterans affairs|va"],
+    "perfect": ["Department of Energy|energy|energy department", "Department of Transportation|transportation|transportation department", "Department of Housing and Urban Development|hud|housing and urban development"]
+  },
+  {
+    "id": "first-amendment-freedoms",
+    "category": "AP US Government",
+    "text": "Name a freedom protected by the First Amendment.",
+    "common": ["Speech|freedom of speech", "Religion|freedom of religion"],
+    "known": ["Press|freedom of the press"],
+    "rare": ["Assembly|freedom of assembly|right to assemble"],
+    "perfect": ["Petition|right to petition"]
+  },
+  {
+    "id": "piaget-stages",
+    "category": "AP Psychology",
+    "text": "Name one of Piaget's stages of cognitive development.",
+    "common": ["Sensorimotor"],
+    "known": ["Preoperational"],
+    "rare": ["Concrete Operational"],
+    "perfect": ["Formal Operational"]
+  },
+  {
+    "id": "julio-claudian-emperors",
+    "category": "AP European History",
+    "text": "Name a Julio-Claudian Roman emperor.",
+    "common": ["Augustus|octavian", "Nero"],
+    "known": ["Caligula", "Claudius"],
+    "perfect": ["Tiberius"]
+  },
+  {
+    "id": "continents",
+    "category": "AP Human Geography",
+    "text": "Name a continent.",
+    "common": ["Africa", "Asia"],
+    "known": ["Europe", "North America"],
+    "rare": ["South America", "Australia|oceania"],
+    "perfect": ["Antarctica"]
+  },
+  {
+    "id": "spread-stats",
+    "category": "AP Statistics",
+    "text": "Name a measure of center or spread used in statistics.",
+    "common": ["Mean|average|arithmetic mean", "Median"],
+    "known": ["Mode", "Range"],
+    "rare": ["Standard Deviation|sd|stdev"],
+    "deepcut": ["Variance", "Interquartile Range|iqr"],
+    "perfect": ["Mean Absolute Deviation|mad", "Midrange|mid range", "Trimmed Mean", "Coefficient of Variation"]
+  },
+  {
+    "id": "probability-distributions",
+    "category": "AP Statistics",
+    "text": "Name a type of probability distribution.",
+    "common": ["Normal|normal distribution|gaussian|bell curve", "Binomial|binomial distribution"],
+    "known": ["Uniform|uniform distribution", "Geometric|geometric distribution"],
+    "rare": ["Poisson|poisson distribution", "t-Distribution|t distribution|students t|t"],
+    "deepcut": ["Chi-Square|chi squared|chi square distribution", "Exponential|exponential distribution", "Bernoulli|bernoulli distribution"],
+    "perfect": ["Hypergeometric|hypergeometric distribution", "F-Distribution|f distribution|f", "Negative Binomial|negative binomial distribution", "Multinomial|multinomial distribution"]
+  },
+  {
+    "id": "sorting-algorithms",
+    "category": "AP Computer Science",
+    "text": "Name a sorting algorithm.",
+    "common": ["Bubble Sort", "Selection Sort"],
+    "known": ["Insertion Sort", "Merge Sort|mergesort"],
+    "rare": ["Quick Sort|quicksort"],
+    "deepcut": ["Heap Sort|heapsort", "Radix Sort"],
+    "perfect": ["Shell Sort|shellsort", "Counting Sort", "Bucket Sort", "Tim Sort|timsort", "Bogo Sort|bogosort", "Cocktail Shaker Sort|cocktail sort|shaker sort"]
+  },
+  {
+    "id": "data-structures",
+    "category": "AP Computer Science",
+    "text": "Name a data structure.",
+    "common": ["Array", "Linked List", "ArrayList|array list"],
+    "known": ["Stack", "Queue", "2D Array|two dimensional array|2d array|matrix"],
+    "rare": ["Tree|binary tree", "Graph", "Hash Table|hash map|hashmap|hashtable", "Set|hashset"],
+    "deepcut": ["Heap|binary heap", "Binary Search Tree|bst", "Map|dictionary", "Priority Queue"],
+    "perfect": ["Deque|double ended queue", "Trie|prefix tree", "Doubly Linked List", "Circular Buffer|ring buffer", "AVL Tree", "Red-Black Tree|red black tree"]
+  },
+  {
+    "id": "literary-devices",
+    "category": "AP English",
+    "text": "Name a literary or rhetorical device.",
+    "common": ["Metaphor", "Simile"],
+    "known": ["Irony", "Foreshadowing", "Alliteration", "Personification"],
+    "rare": ["Symbolism", "Imagery", "Hyperbole", "Onomatopoeia"],
+    "deepcut": ["Allusion", "Oxymoron", "Anaphora", "Juxtaposition", "Flashback", "Paradox"],
+    "perfect": ["Synecdoche", "Metonymy", "Chiasmus", "Litotes", "Zeugma", "Apostrophe", "Asyndeton", "Polysyndeton", "Euphemism", "Assonance", "Consonance", "Enjambment"]
+  },
+  {
+    "id": "art-movements",
+    "category": "AP Art History",
+    "text": "Name an art movement or period.",
+    "common": ["Renaissance", "Impressionism"],
+    "known": ["Cubism", "Baroque", "Surrealism"],
+    "rare": ["Romanticism", "Realism", "Expressionism", "Pop Art"],
+    "deepcut": ["Rococo", "Neoclassicism", "Post-Impressionism|postimpressionism", "Abstract Expressionism", "Gothic"],
+    "perfect": ["Dada|dadaism", "Mannerism", "Fauvism", "Futurism", "Art Nouveau", "Minimalism", "Pointillism", "De Stijl", "Bauhaus", "Harlem Renaissance"]
+  },
+  {
+    "id": "fed-monetary-tools",
+    "category": "AP Macroeconomics",
+    "text": "Name a tool the Federal Reserve uses to carry out monetary policy.",
+    "common": ["Open Market Operations|omo|buying bonds|selling bonds"],
+    "known": ["Discount Rate|discount window"],
+    "rare": ["Reserve Requirement|reserve ratio|required reserve ratio"],
+    "deepcut": ["Interest on Reserves|interest on reserve balances|iorb|ioer"],
+    "perfect": ["Quantitative Easing|qe", "Forward Guidance", "Overnight Reverse Repo|reverse repo|on rrp", "Federal Funds Rate Target|federal funds rate|fed funds rate"]
+  },
+  {
+    "id": "market-structures",
+    "category": "AP Microeconomics",
+    "text": "Name a type of market structure studied in economics.",
+    "common": ["Monopoly", "Perfect Competition|perfectly competitive"],
+    "known": ["Oligopoly"],
+    "rare": ["Monopolistic Competition"],
+    "deepcut": ["Monopsony", "Duopoly"],
+    "perfect": ["Natural Monopoly", "Oligopsony", "Cartel"]
+  },
+  {
+    "id": "fundamental-forces",
+    "category": "AP Physics",
+    "text": "Name a fundamental force of nature.",
+    "common": ["Gravity|gravitational force|gravitation"],
+    "known": ["Electromagnetism|electromagnetic force|electromagnetic"],
+    "rare": ["Strong Nuclear Force|strong force|strong interaction|strong nuclear"],
+    "perfect": ["Weak Nuclear Force|weak force|weak interaction|weak nuclear"]
+  },
+  {
+    "id": "energy-units",
+    "category": "AP Physics",
+    "text": "Name a unit used to measure energy.",
+    "common": ["Joule|j", "Calorie|cal"],
+    "known": ["Kilowatt-hour|kwh|kilowatt hour", "Kilocalorie|kcal|food calorie"],
+    "rare": ["Electronvolt|ev|electron volt"],
+    "deepcut": ["BTU|british thermal unit", "Kilojoule|kj"],
+    "perfect": ["Erg", "Therm", "Foot-Pound|foot pound|ft lb", "Megaton|megaton of tnt", "Hartree"]
+  },
+  {
+    "id": "derivative-rules",
+    "category": "AP Calculus",
+    "text": "Name a derivative rule.",
+    "common": ["Power Rule", "Chain Rule"],
+    "known": ["Product Rule", "Quotient Rule"],
+    "rare": ["Sum Rule"],
+    "deepcut": ["Constant Rule", "Constant Multiple Rule", "Difference Rule"],
+    "perfect": ["Implicit Differentiation", "Inverse Function Rule|inverse rule", "Logarithmic Differentiation", "Reciprocal Rule", "Exponential Rule"]
+  },
+  {
+    "id": "later-amendments",
+    "category": "AP US Government",
+    "text": "Name a constitutional amendment ratified after the Bill of Rights, by number.",
+    "common": ["13th Amendment|13|13th|thirteenth|thirteenth amendment", "19th Amendment|19|19th|nineteenth|nineteenth amendment"],
+    "known": ["14th Amendment|14|14th|fourteenth|fourteenth amendment", "15th Amendment|15|15th|fifteenth|fifteenth amendment"],
+    "rare": ["18th Amendment|18|18th|eighteenth|eighteenth amendment", "21st Amendment|21|21st|twenty first|twenty first amendment", "26th Amendment|26|26th|twenty sixth|twenty sixth amendment"],
+    "deepcut": ["16th Amendment|16|16th|sixteenth|sixteenth amendment", "17th Amendment|17|17th|seventeenth|seventeenth amendment", "22nd Amendment|22|22nd|twenty second|twenty second amendment", "25th Amendment|25|25th|twenty fifth|twenty fifth amendment"],
+    "perfect": ["11th Amendment|11|11th|eleventh|eleventh amendment", "12th Amendment|12|12th|twelfth|twelfth amendment", "20th Amendment|20|20th|twentieth|twentieth amendment", "23rd Amendment|23|23rd|twenty third|twenty third amendment", "24th Amendment|24|24th|twenty fourth|twenty fourth amendment", "27th Amendment|27|27th|twenty seventh|twenty seventh amendment"]
+  },
+  {
+    "id": "halogens",
+    "category": "AP Chemistry",
+    "text": "Name a halogen.",
+    "common": ["Chlorine|cl", "Fluorine|f"],
+    "known": ["Bromine|br", "Iodine|i"],
+    "deepcut": ["Astatine|at"],
+    "perfect": ["Tennessine|ts"]
+  },
+  {
+    "id": "alkaline-earth-metals",
+    "category": "AP Chemistry",
+    "text": "Name an alkaline earth metal.",
+    "common": ["Calcium|ca", "Magnesium|mg"],
+    "known": ["Beryllium|be"],
+    "rare": ["Strontium|sr", "Barium|ba"],
+    "perfect": ["Radium|ra"]
+  },
+  {
+    "id": "strong-acids",
+    "category": "AP Chemistry",
+    "text": "Name a strong acid.",
+    "common": ["Hydrochloric Acid|hcl|hydrochloric"],
+    "known": ["Sulfuric Acid|h2so4|sulfuric", "Nitric Acid|hno3|nitric"],
+    "rare": ["Hydrobromic Acid|hbr|hydrobromic", "Hydroiodic Acid|hi|hydroiodic"],
+    "deepcut": ["Perchloric Acid|hclo4|perchloric"],
+    "perfect": ["Chloric Acid|hclo3|chloric"]
+  },
+  {
+    "id": "strong-bases",
+    "category": "AP Chemistry",
+    "text": "Name a strong base.",
+    "common": ["Sodium Hydroxide|naoh|lye"],
+    "known": ["Potassium Hydroxide|koh"],
+    "rare": ["Lithium Hydroxide|lioh", "Calcium Hydroxide|ca oh 2|caoh2"],
+    "deepcut": ["Barium Hydroxide|ba oh 2|baoh2", "Strontium Hydroxide|sr oh 2|sroh2"],
+    "perfect": ["Rubidium Hydroxide|rboh", "Cesium Hydroxide|csoh|caesium hydroxide"]
+  },
+  {
+    "id": "gas-laws",
+    "category": "AP Chemistry",
+    "text": "Name a gas law.",
+    "common": ["Ideal Gas Law|pv nrt|pv=nrt", "Boyle's Law|boyle|boyle law"],
+    "known": ["Charles's Law|charles law|charles", "Avogadro's Law|avogadro|avogadro law"],
+    "rare": ["Gay-Lussac's Law|gay lussac|gay lussac law", "Combined Gas Law"],
+    "deepcut": ["Dalton's Law|dalton|dalton law|daltons law of partial pressures|law of partial pressures"],
+    "perfect": ["Graham's Law|graham|graham law|grahams law of effusion", "Van der Waals Equation|van der waals", "Henry's Law|henry law"]
+  },
+  {
+    "id": "odd-symbol-elements",
+    "category": "AP Chemistry",
+    "text": "Name an element whose symbol doesn't come from its English name.",
+    "common": ["Sodium|na", "Iron|fe"],
+    "known": ["Gold|au", "Potassium|k"],
+    "rare": ["Silver|ag", "Copper|cu"],
+    "deepcut": ["Lead|pb", "Mercury|hg"],
+    "perfect": ["Tin|sn", "Antimony|sb", "Tungsten|w"]
+  },
+  {
+    "id": "periodic-trends",
+    "category": "AP Chemistry",
+    "text": "Name a periodic trend.",
+    "common": ["Atomic Radius|atomic size"],
+    "known": ["Electronegativity", "Ionization Energy"],
+    "rare": ["Electron Affinity", "Ionic Radius|ionic size"],
+    "deepcut": ["Metallic Character"],
+    "perfect": ["Effective Nuclear Charge|zeff", "Shielding|shielding effect|electron shielding", "Reactivity"]
+  },
+  {
+    "id": "reaction-types",
+    "category": "AP Chemistry",
+    "text": "Name a type of chemical reaction.",
+    "common": ["Combustion", "Synthesis|combination"],
+    "known": ["Decomposition", "Single Replacement|single displacement"],
+    "rare": ["Double Replacement|double displacement|metathesis", "Neutralization|acid base"],
+    "deepcut": ["Redox|oxidation reduction", "Precipitation"],
+    "perfect": ["Hydrolysis", "Disproportionation", "Polymerization"]
+  },
+  {
+    "id": "lab-glassware",
+    "category": "AP Chemistry",
+    "text": "Name a piece of chemistry lab equipment.",
+    "common": ["Beaker", "Test Tube"],
+    "known": ["Graduated Cylinder", "Bunsen Burner"],
+    "rare": ["Erlenmeyer Flask", "Pipette|pipet"],
+    "deepcut": ["Burette|buret", "Volumetric Flask", "Crucible"],
+    "perfect": ["Desiccator", "Separatory Funnel", "Watch Glass", "Evaporating Dish", "Buchner Funnel"]
+  },
+  {
+    "id": "nitrogenous-bases",
+    "category": "AP Biology",
+    "text": "Name a nitrogenous base found in DNA or RNA.",
+    "common": ["Adenine|a"],
+    "known": ["Guanine|g", "Cytosine|c"],
+    "rare": ["Thymine|t"],
+    "perfect": ["Uracil|u"]
+  },
+  {
+    "id": "macromolecules",
+    "category": "AP Biology",
+    "text": "Name one of the four major classes of biological macromolecules.",
+    "common": ["Proteins|protein"],
+    "known": ["Carbohydrates|carbohydrate|carbs|polysaccharides"],
+    "rare": ["Lipids|lipid|fats"],
+    "perfect": ["Nucleic Acids|nucleic acid|dna|rna"]
+  },
+  {
+    "id": "human-hormones",
+    "category": "AP Biology",
+    "text": "Name a hormone produced in the human body.",
+    "common": ["Insulin", "Adrenaline|epinephrine"],
+    "known": ["Testosterone", "Estrogen|oestrogen", "Cortisol"],
+    "rare": ["Glucagon", "Oxytocin", "Melatonin", "Progesterone"],
+    "deepcut": ["Thyroxine|t4", "Growth Hormone|hgh|human growth hormone|somatotropin", "Dopamine", "Serotonin", "Antidiuretic Hormone|adh|vasopressin"],
+    "perfect": ["Leptin", "Ghrelin", "Calcitonin", "Parathyroid Hormone|pth", "Prolactin", "Aldosterone", "Follicle Stimulating Hormone|fsh", "Luteinizing Hormone|lh", "Erythropoietin|epo"]
+  },
+  {
+    "id": "energy-pathways",
+    "category": "AP Biology",
+    "text": "Name a stage of cellular respiration or photosynthesis.",
+    "common": ["Glycolysis", "Krebs Cycle|citric acid cycle|tca cycle|krebs"],
+    "known": ["Electron Transport Chain|etc", "Calvin Cycle|calvin benson cycle|light independent reactions|dark reactions"],
+    "rare": ["Light-Dependent Reactions|light reactions|light dependent reaction"],
+    "deepcut": ["Oxidative Phosphorylation", "Pyruvate Oxidation|link reaction|transition reaction"],
+    "perfect": ["Chemiosmosis", "Photolysis", "Fermentation", "Photorespiration"]
+  },
+  {
+    "id": "organ-systems",
+    "category": "AP Biology",
+    "text": "Name a human organ system.",
+    "common": ["Circulatory System|circulatory|cardiovascular|cardiovascular system", "Nervous System|nervous"],
+    "known": ["Respiratory System|respiratory", "Digestive System|digestive", "Skeletal System|skeletal"],
+    "rare": ["Muscular System|muscular", "Immune System|immune", "Endocrine System|endocrine"],
+    "deepcut": ["Reproductive System|reproductive", "Excretory System|excretory|urinary system|urinary|renal system"],
+    "perfect": ["Integumentary System|integumentary", "Lymphatic System|lymphatic"]
+  },
+  {
+    "id": "membrane-transport",
+    "category": "AP Biology",
+    "text": "Name a way substances move across a cell membrane.",
+    "common": ["Diffusion|simple diffusion", "Osmosis"],
+    "known": ["Active Transport", "Facilitated Diffusion"],
+    "rare": ["Endocytosis", "Exocytosis"],
+    "deepcut": ["Phagocytosis", "Pinocytosis", "Sodium-Potassium Pump|sodium potassium pump|na k pump"],
+    "perfect": ["Receptor-Mediated Endocytosis|receptor mediated endocytosis", "Cotransport|secondary active transport|symport|antiport"]
+  },
+  {
+    "id": "evolution-mechanisms",
+    "category": "AP Biology",
+    "text": "Name a mechanism of evolution.",
+    "common": ["Natural Selection"],
+    "known": ["Genetic Drift", "Mutation|mutations"],
+    "rare": ["Gene Flow|migration", "Sexual Selection"],
+    "deepcut": ["Artificial Selection|selective breeding", "Bottleneck Effect|bottleneck"],
+    "perfect": ["Founder Effect", "Nonrandom Mating|non random mating", "Horizontal Gene Transfer"]
+  },
+  {
+    "id": "species-interactions",
+    "category": "AP Biology",
+    "text": "Name a type of ecological interaction between species.",
+    "common": ["Mutualism", "Predation"],
+    "known": ["Parasitism", "Commensalism"],
+    "rare": ["Competition|interspecific competition"],
+    "deepcut": ["Herbivory"],
+    "perfect": ["Amensalism", "Mimicry", "Neutralism"]
+  },
+  {
+    "id": "taxonomic-ranks",
+    "category": "AP Biology",
+    "text": "Name a taxonomic rank.",
+    "common": ["Species", "Kingdom"],
+    "known": ["Genus", "Phylum"],
+    "rare": ["Family", "Order"],
+    "deepcut": ["Class"],
+    "perfect": ["Domain"]
+  },
+  {
+    "id": "enzymes",
+    "category": "AP Biology",
+    "text": "Name an enzyme.",
+    "common": ["Amylase", "DNA Polymerase|polymerase"],
+    "known": ["Helicase", "Lipase", "Pepsin"],
+    "rare": ["Lactase", "Ligase|dna ligase", "RNA Polymerase", "Catalase"],
+    "deepcut": ["Primase", "Trypsin", "Topoisomerase", "ATP Synthase", "Sucrase"],
+    "perfect": ["Rubisco", "Reverse Transcriptase", "Telomerase", "Maltase", "Lysozyme", "Restriction Enzyme|restriction endonuclease", "Kinase", "Carbonic Anhydrase"]
+  },
+  {
+    "id": "si-units-named-after-scientists",
+    "category": "AP Physics",
+    "text": "Name an SI unit named after a scientist.",
+    "common": ["Newton", "Joule"],
+    "known": ["Watt", "Volt", "Kelvin"],
+    "rare": ["Pascal", "Coulomb", "Ampere|amp|amps"],
+    "deepcut": ["Ohm", "Hertz", "Tesla"],
+    "perfect": ["Farad", "Henry", "Weber", "Siemens", "Becquerel", "Gray", "Sievert"]
+  },
+  {
+    "id": "em-spectrum",
+    "category": "AP Physics",
+    "text": "Name a region of the electromagnetic spectrum.",
+    "common": ["Visible Light|visible|light", "Radio Waves|radio|radio wave"],
+    "known": ["Microwaves|microwave", "X-Rays|x ray|xray|xrays"],
+    "rare": ["Ultraviolet|uv|ultraviolet light"],
+    "deepcut": ["Infrared|ir|infrared light"],
+    "perfect": ["Gamma Rays|gamma|gamma ray"]
+  },
+  {
+    "id": "vector-quantities",
+    "category": "AP Physics",
+    "text": "Name a vector quantity.",
+    "common": ["Velocity", "Force"],
+    "known": ["Acceleration", "Displacement"],
+    "rare": ["Momentum|linear momentum", "Weight"],
+    "deepcut": ["Torque", "Electric Field", "Impulse"],
+    "perfect": ["Magnetic Field", "Angular Momentum", "Angular Velocity", "Angular Acceleration", "Gravitational Field"]
+  },
+  {
+    "id": "simple-machines",
+    "category": "AP Physics",
+    "text": "Name one of the six classical simple machines.",
+    "common": ["Lever", "Pulley"],
+    "known": ["Inclined Plane|ramp", "Wheel and Axle"],
+    "rare": ["Wedge"],
+    "perfect": ["Screw"]
+  },
+  {
+    "id": "forms-of-energy",
+    "category": "AP Physics",
+    "text": "Name a form of energy.",
+    "common": ["Kinetic|kinetic energy", "Potential|potential energy"],
+    "known": ["Thermal|thermal energy|heat", "Chemical|chemical energy"],
+    "rare": ["Electrical|electrical energy|electric", "Nuclear|nuclear energy", "Gravitational Potential|gravitational potential energy|gravitational"],
+    "deepcut": ["Elastic Potential|elastic potential energy|elastic|spring potential", "Mechanical|mechanical energy", "Sound|sound energy|acoustic"],
+    "perfect": ["Radiant|radiant energy|light energy|electromagnetic", "Rotational Kinetic|rotational kinetic energy|rotational", "Internal Energy|internal", "Magnetic|magnetic energy"]
+  },
+  {
+    "id": "subatomic-particles",
+    "category": "AP Physics",
+    "text": "Name a subatomic particle.",
+    "common": ["Electron", "Proton", "Neutron"],
+    "known": ["Photon", "Quark"],
+    "rare": ["Neutrino", "Positron"],
+    "deepcut": ["Muon", "Gluon", "Higgs Boson|higgs"],
+    "perfect": ["Tau|tau lepton", "Pion|pi meson", "W Boson", "Z Boson", "Graviton", "Antiproton", "Meson", "Baryon", "Hadron", "Lepton"]
+  },
+  {
+    "id": "circuit-components",
+    "category": "AP Physics",
+    "text": "Name a component used in electric circuits.",
+    "common": ["Resistor", "Battery"],
+    "known": ["Capacitor", "Switch", "Wire"],
+    "rare": ["Light Bulb|bulb|lamp", "Inductor"],
+    "deepcut": ["Diode", "Fuse", "Ammeter", "Voltmeter"],
+    "perfect": ["Transistor", "LED|light emitting diode", "Potentiometer|rheostat", "Transformer", "Galvanometer", "Circuit Breaker"]
+  },
+  {
+    "id": "famous-physicists",
+    "category": "AP Physics",
+    "text": "Name a famous physicist.",
+    "common": ["Isaac Newton|newton", "Albert Einstein|einstein"],
+    "known": ["Galileo Galilei|galileo", "Stephen Hawking|hawking", "Marie Curie|curie"],
+    "rare": ["Niels Bohr|bohr", "Max Planck|planck", "Michael Faraday|faraday", "Nikola Tesla|tesla"],
+    "deepcut": ["James Clerk Maxwell|maxwell", "Richard Feynman|feynman", "Ernest Rutherford|rutherford", "Werner Heisenberg|heisenberg", "Erwin Schrodinger|schrodinger|schroedinger"],
+    "perfect": ["Paul Dirac|dirac", "Enrico Fermi|fermi", "Johannes Kepler|kepler", "Robert Hooke|hooke", "Robert Oppenheimer|oppenheimer|j robert oppenheimer", "Wolfgang Pauli|pauli", "Louis de Broglie|de broglie", "Christiaan Huygens|huygens"]
+  },
+  {
+    "id": "convergence-tests",
+    "category": "AP Calculus",
+    "text": "Name a test for series convergence or divergence.",
+    "common": ["Ratio Test|ratio"],
+    "known": ["Integral Test|integral", "Comparison Test|direct comparison test|direct comparison"],
+    "rare": ["Alternating Series Test|alternating series|leibniz test", "Root Test|root"],
+    "deepcut": ["Limit Comparison Test|limit comparison", "nth Term Test|divergence test|nth term test for divergence"],
+    "perfect": ["p-Series Test|p series|p series test", "Geometric Series Test|geometric series", "Telescoping Series|telescoping"]
+  },
+  {
+    "id": "integration-techniques",
+    "category": "AP Calculus",
+    "text": "Name a technique of integration.",
+    "common": ["u-Substitution|u sub|substitution|u substitution"],
+    "known": ["Integration by Parts|by parts|ibp"],
+    "rare": ["Partial Fractions|partial fraction decomposition"],
+    "deepcut": ["Trigonometric Substitution|trig substitution|trig sub"],
+    "perfect": ["Tabular Integration|tabular method|di method", "Long Division|polynomial long division", "Completing the Square", "Riemann Sum|riemann sums"]
+  },
+  {
+    "id": "trig-functions",
+    "category": "AP Precalculus",
+    "text": "Name one of the six trigonometric functions.",
+    "common": ["Sine|sin", "Cosine|cos"],
+    "known": ["Tangent|tan"],
+    "rare": ["Secant|sec"],
+    "deepcut": ["Cosecant|csc"],
+    "perfect": ["Cotangent|cot"]
+  },
+  {
+    "id": "calculus-theorems",
+    "category": "AP Calculus",
+    "text": "Name a named theorem or rule from AP Calculus.",
+    "common": ["Mean Value Theorem|mvt", "Fundamental Theorem of Calculus|ftc"],
+    "known": ["Intermediate Value Theorem|ivt", "L'Hopital's Rule|lhopital|lhopitals rule|l hospital rule"],
+    "rare": ["Extreme Value Theorem|evt", "Squeeze Theorem|sandwich theorem|squeeze"],
+    "deepcut": ["Rolle's Theorem|rolle|rolles", "Chain Rule"],
+    "perfect": ["Mean Value Theorem for Integrals", "Taylor's Theorem|taylor theorem", "Lagrange Error Bound|lagrange error|taylor remainder", "Alternating Series Error Bound|alternating series remainder"]
+  },
+  {
+    "id": "parent-functions",
+    "category": "AP Precalculus",
+    "text": "Name a parent function family.",
+    "common": ["Linear", "Quadratic"],
+    "known": ["Exponential", "Cubic", "Absolute Value"],
+    "rare": ["Logarithmic|log", "Square Root|radical"],
+    "deepcut": ["Reciprocal|rational", "Sine|sinusoidal", "Constant"],
+    "perfect": ["Logistic", "Cube Root", "Step Function|greatest integer|floor", "Piecewise"]
+  },
+  {
+    "id": "conic-sections",
+    "category": "AP Precalculus",
+    "text": "Name a conic section.",
+    "common": ["Circle", "Parabola"],
+    "known": ["Ellipse"],
+    "rare": ["Hyperbola"],
+    "perfect": ["Degenerate Conic|point|line|degenerate"]
+  },
+  {
+    "id": "sampling-methods",
+    "category": "AP Statistics",
+    "text": "Name a sampling method.",
+    "common": ["Simple Random Sample|srs|simple random sampling|random sampling"],
+    "known": ["Stratified Random Sample|stratified|stratified sampling", "Cluster Sample|cluster|cluster sampling"],
+    "rare": ["Systematic Sample|systematic|systematic sampling", "Convenience Sample|convenience|convenience sampling"],
+    "deepcut": ["Voluntary Response Sample|voluntary response|voluntary response sampling"],
+    "perfect": ["Multistage Sample|multistage|multistage sampling", "Snowball Sample|snowball sampling", "Quota Sample|quota sampling"]
+  },
+  {
+    "id": "survey-bias",
+    "category": "AP Statistics",
+    "text": "Name a type of bias in sampling or surveys.",
+    "common": ["Response Bias", "Nonresponse Bias|nonresponse|non response bias"],
+    "known": ["Undercoverage|undercoverage bias", "Voluntary Response Bias"],
+    "rare": ["Selection Bias", "Wording Bias|question wording bias|leading questions"],
+    "deepcut": ["Convenience Sampling Bias|convenience bias"],
+    "perfect": ["Social Desirability Bias", "Survivorship Bias", "Recall Bias", "Interviewer Bias"]
+  },
+  {
+    "id": "inference-procedures",
+    "category": "AP Statistics",
+    "text": "Name an inference procedure from AP Statistics.",
+    "common": ["One-Sample t-Test|one sample t test|1 sample t test|t test", "One-Proportion z-Test|one proportion z test|1 prop z test|z test"],
+    "known": ["Two-Sample t-Test|two sample t test|2 sample t test", "Paired t-Test|paired t test|matched pairs t test"],
+    "rare": ["Chi-Square Goodness of Fit|chi square goodness of fit|goodness of fit test", "Two-Proportion z-Test|two proportion z test|2 prop z test"],
+    "deepcut": ["Chi-Square Test for Independence|chi square independence|chi square test of independence", "Chi-Square Test for Homogeneity|chi square homogeneity|chi square test of homogeneity"],
+    "perfect": ["Linear Regression t-Test|t test for slope|regression t test", "Confidence Interval for Slope|t interval for slope"]
+  },
+  {
+    "id": "data-displays",
+    "category": "AP Statistics",
+    "text": "Name a type of graph used to display data.",
+    "common": ["Histogram", "Bar Graph|bar chart"],
+    "known": ["Box Plot|boxplot|box and whisker plot", "Scatterplot|scatter plot"],
+    "rare": ["Pie Chart|pie graph", "Dotplot|dot plot"],
+    "deepcut": ["Stemplot|stem and leaf plot|stem plot", "Residual Plot", "Time Plot|time series plot"],
+    "perfect": ["Ogive|cumulative frequency plot", "Mosaic Plot", "Segmented Bar Graph|segmented bar chart", "Normal Probability Plot|qq plot"]
+  },
+  {
+    "id": "java-keywords",
+    "category": "AP Computer Science",
+    "text": "Name a reserved keyword in Java.",
+    "common": ["public", "class", "int", "void"],
+    "known": ["static", "return", "if", "for", "while", "private"],
+    "rare": ["new", "else", "double", "boolean", "final"],
+    "deepcut": ["this", "super", "extends", "import", "break"],
+    "perfect": ["implements", "abstract", "interface", "try", "catch", "throw", "continue", "switch", "char", "instanceof", "package", "protected", "enum", "finally", "long"]
+  },
+  {
+    "id": "big-o-classes",
+    "category": "AP Computer Science",
+    "text": "Name a Big-O time complexity class.",
+    "common": ["O(n)|linear|linear time|o n", "O(1)|constant|constant time|o 1"],
+    "known": ["O(n^2)|quadratic|quadratic time|o n squared|o n2", "O(log n)|logarithmic|logarithmic time|log n|o logn"],
+    "rare": ["O(n log n)|linearithmic|n log n|o nlogn|log linear"],
+    "deepcut": ["O(2^n)|exponential|exponential time|o 2n"],
+    "perfect": ["O(n!)|factorial|factorial time", "O(n^3)|cubic|cubic time|o n cubed|o n3"]
+  },
+  {
+    "id": "logic-gates",
+    "category": "AP Computer Science",
+    "text": "Name a logic gate.",
+    "common": ["AND|and gate", "OR|or gate"],
+    "known": ["NOT|not gate|inverter"],
+    "rare": ["XOR|xor gate|exclusive or"],
+    "deepcut": ["NAND|nand gate", "NOR|nor gate"],
+    "perfect": ["XNOR|xnor gate|exclusive nor", "Buffer|buffer gate"]
+  },
+  {
+    "id": "network-protocols",
+    "category": "AP Computer Science",
+    "text": "Name an internet or networking protocol.",
+    "common": ["HTTP|hypertext transfer protocol", "HTTPS"],
+    "known": ["TCP|transmission control protocol", "IP|internet protocol"],
+    "rare": ["UDP|user datagram protocol", "DNS|domain name system"],
+    "deepcut": ["SMTP", "FTP|file transfer protocol", "SSH|secure shell", "TLS|ssl|transport layer security"],
+    "perfect": ["DHCP", "IMAP", "POP3|pop", "ARP", "ICMP", "BGP|border gateway protocol", "SFTP"]
+  },
+  {
+    "id": "cybersecurity-threats",
+    "category": "AP Computer Science",
+    "text": "Name a cybersecurity threat or attack.",
+    "common": ["Phishing", "Malware", "Virus|computer virus"],
+    "known": ["Ransomware", "DDoS|ddos attack|distributed denial of service|dos|denial of service"],
+    "rare": ["Spyware", "Trojan Horse|trojan", "Keylogging|keylogger"],
+    "deepcut": ["Worm", "Man-in-the-Middle|man in the middle|mitm", "SQL Injection", "Social Engineering"],
+    "perfect": ["Rogue Access Point", "Brute Force|brute force attack", "Spoofing", "Adware", "Zero-Day|zero day exploit", "Cross-Site Scripting|xss|cross site scripting", "Rootkit", "Botnet"]
+  },
+  {
+    "id": "java-primitives",
+    "category": "AP Computer Science",
+    "text": "Name a Java primitive data type.",
+    "common": ["int"],
+    "known": ["double", "boolean"],
+    "rare": ["char"],
+    "deepcut": ["long", "float"],
+    "perfect": ["byte", "short"]
+  },
+  {
+    "id": "programming-languages",
+    "category": "AP Computer Science",
+    "text": "Name a programming language.",
+    "common": ["Python", "Java"],
+    "known": ["JavaScript|js", "C++|cpp|c plus plus", "C"],
+    "rare": ["C#|csharp", "SQL", "Swift", "Ruby", "Scratch"],
+    "deepcut": ["Go|golang", "Rust", "Kotlin", "PHP", "R", "TypeScript|ts", "MATLAB"],
+    "perfect": ["Haskell", "Lisp", "Fortran", "COBOL", "Assembly|asm|assembly language", "Perl", "Pascal", "Scala", "Julia", "Lua", "Dart", "Prolog", "BASIC|visual basic"]
+  },
+  {
+    "id": "forms-of-government",
+    "category": "AP Comparative Government",
+    "text": "Name a form or system of government.",
+    "common": ["Democracy", "Monarchy"],
+    "known": ["Dictatorship", "Republic", "Oligarchy"],
+    "rare": ["Theocracy", "Authoritarianism|authoritarian", "Totalitarianism|totalitarian", "Anarchy"],
+    "deepcut": ["Constitutional Monarchy", "Federal System|federalism|federation", "Unitary System|unitary state|unitary", "Parliamentary System|parliamentary democracy|parliamentary", "Presidential System|presidential democracy"],
+    "perfect": ["Confederation|confederal system|confederacy", "Aristocracy", "Plutocracy", "Technocracy", "Junta|military junta", "Absolute Monarchy", "Direct Democracy", "Kleptocracy"]
+  },
+  {
+    "id": "comp-gov-countries",
+    "category": "AP Comparative Government",
+    "text": "Name one of the six countries studied in AP Comparative Government.",
+    "common": ["China|prc|peoples republic of china", "United Kingdom|uk|britain|great britain|england"],
+    "known": ["Russia|russian federation"],
+    "rare": ["Mexico"],
+    "deepcut": ["Iran|islamic republic of iran"],
+    "perfect": ["Nigeria"]
+  },
+  {
+    "id": "linkage-institutions",
+    "category": "AP US Government",
+    "text": "Name a linkage institution in American politics.",
+    "common": ["Political Parties|parties|political party"],
+    "known": ["Elections|voting|election"],
+    "rare": ["Media|mass media|news media|the press"],
+    "perfect": ["Interest Groups|interest group|lobbies|lobbying groups"]
+  },
+  {
+    "id": "presidential-powers",
+    "category": "AP US Government",
+    "text": "Name a formal or informal power of the US President.",
+    "common": ["Veto|veto power", "Commander in Chief"],
+    "known": ["Executive Order|executive orders", "Pardon|pardons|pardon power", "Negotiate Treaties|treaties|treaty making|make treaties"],
+    "rare": ["Appoint Judges|appointment power|appointments|nominate judges", "State of the Union|state of the union address"],
+    "deepcut": ["Executive Agreement|executive agreements", "Pocket Veto", "Signing Statement|signing statements", "Executive Privilege"],
+    "perfect": ["Bully Pulpit", "Recess Appointment|recess appointments", "Convene Congress|call special sessions|special session", "Receive Ambassadors|receive foreign ambassadors"]
+  },
+  {
+    "id": "federal-agencies",
+    "category": "AP US Government",
+    "text": "Name a federal agency or independent regulatory body (acronyms are fine).",
+    "common": ["FBI|federal bureau of investigation", "CIA|central intelligence agency", "NASA"],
+    "known": ["EPA|environmental protection agency", "IRS|internal revenue service", "FDA|food and drug administration"],
+    "rare": ["FEMA|federal emergency management agency", "CDC|centers for disease control", "NSA|national security agency", "Federal Reserve|the fed|federal reserve system"],
+    "deepcut": ["FCC|federal communications commission", "SEC|securities and exchange commission", "TSA|transportation security administration", "USPS|postal service|us postal service", "DEA|drug enforcement administration"],
+    "perfect": ["FEC|federal election commission", "FTC|federal trade commission", "OSHA|occupational safety and health administration", "NLRB|national labor relations board", "ATF", "EEOC|equal employment opportunity commission", "NRC|nuclear regulatory commission", "NOAA"]
+  },
+  {
+    "id": "political-ideologies",
+    "category": "AP US Government",
+    "text": "Name a political ideology.",
+    "common": ["Liberalism|liberal", "Conservatism|conservative"],
+    "known": ["Socialism|socialist", "Communism|communist", "Libertarianism|libertarian"],
+    "rare": ["Fascism|fascist", "Anarchism|anarchist", "Populism|populist"],
+    "deepcut": ["Nationalism|nationalist", "Progressivism|progressive", "Marxism|marxist"],
+    "perfect": ["Neoliberalism|neoliberal", "Neoconservatism|neoconservative|neocon", "Environmentalism|green politics", "Feminism", "Classical Liberalism", "Social Democracy|social democrat", "Monarchism"]
+  },
+  {
+    "id": "civil-rights-laws",
+    "category": "AP US Government",
+    "text": "Name a landmark federal civil rights law.",
+    "common": ["Civil Rights Act of 1964|civil rights act|cra 1964", "Voting Rights Act of 1965|voting rights act|vra"],
+    "known": ["Americans with Disabilities Act|ada"],
+    "rare": ["Title IX|title 9|title nine"],
+    "deepcut": ["Fair Housing Act|civil rights act of 1968", "Equal Pay Act|equal pay act of 1963"],
+    "perfect": ["Civil Rights Act of 1957", "Age Discrimination in Employment Act|adea", "Civil Rights Act of 1991", "Pregnancy Discrimination Act", "Indian Citizenship Act"]
+  },
+  {
+    "id": "twentieth-century-presidents",
+    "category": "APUSH",
+    "text": "Name a US President who served during the 20th century (1901–2000).",
+    "common": ["Franklin D. Roosevelt|fdr|franklin roosevelt|franklin delano roosevelt|roosevelt", "John F. Kennedy|jfk|kennedy|john kennedy"],
+    "known": ["Richard Nixon|nixon", "Ronald Reagan|reagan", "Theodore Roosevelt|teddy roosevelt|tr|theodore roosevelt|teddy", "Bill Clinton|clinton"],
+    "rare": ["Harry Truman|truman|harry s truman", "Dwight D. Eisenhower|eisenhower|ike|dwight eisenhower", "Woodrow Wilson|wilson", "Lyndon B. Johnson|lbj|lyndon johnson|johnson"],
+    "deepcut": ["Herbert Hoover|hoover", "Jimmy Carter|carter", "Gerald Ford|ford", "George H. W. Bush|bush|george bush|george hw bush|bush sr"],
+    "perfect": ["Calvin Coolidge|coolidge", "Warren G. Harding|harding|warren harding", "William Howard Taft|taft", "William McKinley|mckinley"]
+  },
+  {
+    "id": "us-wars",
+    "category": "APUSH",
+    "text": "Name a war the United States fought in.",
+    "common": ["Civil War|american civil war", "Revolutionary War|american revolution|war of independence"],
+    "known": ["World War II|wwii|ww2|second world war|world war 2", "World War I|wwi|ww1|first world war|world war 1|great war", "Vietnam War|vietnam"],
+    "rare": ["Korean War|korea", "War of 1812", "Mexican-American War|mexican war|mexican american war"],
+    "deepcut": ["Spanish-American War|spanish american war", "Gulf War|persian gulf war|operation desert storm", "Iraq War|iraq", "War in Afghanistan|afghanistan war|afghanistan"],
+    "perfect": ["French and Indian War|seven years war", "Philippine-American War|philippine american war", "Seminole Wars|seminole war", "Barbary Wars|barbary war|first barbary war", "Quasi-War|quasi war"]
+  },
+  {
+    "id": "thirteen-colonies",
+    "category": "APUSH",
+    "text": "Name one of the original Thirteen Colonies.",
+    "common": ["Virginia", "Massachusetts|massachusetts bay"],
+    "known": ["New York", "Pennsylvania", "Georgia"],
+    "rare": ["Maryland", "North Carolina", "South Carolina", "New Jersey"],
+    "deepcut": ["Connecticut", "Rhode Island"],
+    "perfect": ["New Hampshire", "Delaware"]
+  },
+  {
+    "id": "chief-justices",
+    "category": "AP US Government",
+    "text": "Name a Chief Justice of the United States.",
+    "common": ["John Roberts|roberts", "John Marshall|marshall"],
+    "known": ["Earl Warren|warren", "John Jay|jay"],
+    "rare": ["Roger Taney|taney", "William Rehnquist|rehnquist", "William Howard Taft|taft"],
+    "deepcut": ["Warren Burger|burger", "Charles Evans Hughes|hughes", "Salmon Chase|chase|salmon p chase", "Fred Vinson|vinson"],
+    "perfect": ["John Rutledge|rutledge", "Oliver Ellsworth|ellsworth", "Morrison Waite|waite", "Melville Fuller|fuller", "Edward White|white|edward douglass white", "Harlan Fiske Stone|stone|harlan stone"]
+  },
+  {
+    "id": "muckrakers",
+    "category": "APUSH",
+    "text": "Name a Progressive Era muckraker or reform journalist.",
+    "common": ["Upton Sinclair|sinclair"],
+    "known": ["Ida Tarbell|tarbell", "Jacob Riis|riis"],
+    "rare": ["Lincoln Steffens|steffens"],
+    "deepcut": ["Ray Stannard Baker", "Nellie Bly|bly", "Frank Norris|norris"],
+    "perfect": ["Ida B. Wells|ida b wells|wells", "John Spargo|spargo", "David Graham Phillips", "Samuel Hopkins Adams"]
+  },
+  {
+    "id": "gilded-age-industrialists",
+    "category": "APUSH",
+    "text": "Name a Gilded Age industrialist or financier.",
+    "common": ["Andrew Carnegie|carnegie", "John D. Rockefeller|rockefeller|john rockefeller"],
+    "known": ["J.P. Morgan|jp morgan|morgan|j p morgan", "Cornelius Vanderbilt|vanderbilt"],
+    "rare": ["Henry Ford|ford", "Jay Gould|gould"],
+    "deepcut": ["Leland Stanford|stanford", "George Pullman|pullman", "James J. Hill|james hill|hill"],
+    "perfect": ["Philip Armour|armour", "Gustavus Swift|swift", "Henry Clay Frick|frick", "Andrew Mellon|mellon", "Collis Huntington|huntington"]
+  },
+  {
+    "id": "abolitionists",
+    "category": "APUSH",
+    "text": "Name an American abolitionist.",
+    "common": ["Frederick Douglass|douglass|frederick douglas", "Harriet Tubman|tubman"],
+    "known": ["William Lloyd Garrison|garrison", "Sojourner Truth", "John Brown"],
+    "rare": ["Harriet Beecher Stowe|stowe", "Grimke Sisters|grimke|sarah grimke|angelina grimke"],
+    "deepcut": ["Theodore Weld|weld", "Lucretia Mott|mott", "Wendell Phillips", "David Walker"],
+    "perfect": ["Elijah Lovejoy|lovejoy", "Lydia Maria Child", "Gerrit Smith", "Henry Highland Garnet|garnet", "Arthur Tappan|tappan|lewis tappan", "James Birney|birney"]
+  },
+  {
+    "id": "territorial-acquisitions",
+    "category": "APUSH",
+    "text": "Name a territory the United States acquired after independence.",
+    "common": ["Louisiana Purchase|louisiana territory|louisiana", "Alaska|alaska purchase|sewards folly"],
+    "known": ["Texas|texas annexation", "Mexican Cession", "Hawaii|hawaii annexation"],
+    "rare": ["Oregon Territory|oregon|oregon country", "Florida|adams onis treaty|florida cession", "Puerto Rico"],
+    "deepcut": ["Gadsden Purchase|gadsden", "Philippines", "Guam"],
+    "perfect": ["US Virgin Islands|virgin islands|danish west indies", "American Samoa|samoa", "Panama Canal Zone|canal zone", "Midway|midway islands", "Wake Island"]
+  },
+  {
+    "id": "chinese-dynasties",
+    "category": "AP World History",
+    "text": "Name a Chinese dynasty.",
+    "common": ["Han|han dynasty", "Ming|ming dynasty", "Qing|qing dynasty|ching|manchu"],
+    "known": ["Tang|tang dynasty", "Song|song dynasty|sung", "Qin|qin dynasty|chin"],
+    "rare": ["Yuan|yuan dynasty", "Zhou|zhou dynasty|chou", "Shang|shang dynasty"],
+    "deepcut": ["Sui|sui dynasty", "Jin|jin dynasty"],
+    "perfect": ["Xia|xia dynasty", "Liao|liao dynasty", "Xin|xin dynasty"]
+  },
+  {
+    "id": "japanese-periods",
+    "category": "AP World History",
+    "text": "Name a period or era of Japanese history.",
+    "common": ["Edo|edo period|tokugawa|tokugawa shogunate", "Meiji|meiji era|meiji restoration"],
+    "known": ["Heian|heian period", "Kamakura|kamakura shogunate|kamakura period"],
+    "rare": ["Muromachi|ashikaga|ashikaga shogunate", "Sengoku|sengoku period|warring states", "Nara|nara period"],
+    "deepcut": ["Showa|showa era", "Jomon|jomon period", "Taisho|taisho era"],
+    "perfect": ["Yayoi|yayoi period", "Kofun|kofun period", "Asuka|asuka period", "Azuchi-Momoyama|azuchi momoyama|momoyama", "Heisei|heisei era", "Reiwa|reiwa era"]
+  },
+  {
+    "id": "world-empires",
+    "category": "AP World History",
+    "text": "Name a historical empire.",
+    "common": ["Roman Empire|roman|rome", "Ottoman Empire|ottoman|ottomans", "Mongol Empire|mongol|mongols"],
+    "known": ["British Empire|british", "Persian Empire|persian|achaemenid|achaemenid empire", "Byzantine Empire|byzantine|eastern roman empire"],
+    "rare": ["Aztec Empire|aztec|aztecs|mexica", "Inca Empire|inca|incas|tawantinsuyu", "Mughal Empire|mughal|mughals"],
+    "deepcut": ["Mali Empire|mali", "Songhai Empire|songhai", "Gupta Empire|gupta", "Maurya Empire|maurya|mauryan", "Safavid Empire|safavid"],
+    "perfect": ["Ghana Empire|ghana", "Abbasid Caliphate|abbasid", "Umayyad Caliphate|umayyad", "Khmer Empire|khmer", "Austro-Hungarian Empire|austria hungary|austro hungarian", "Holy Roman Empire|hre", "Russian Empire", "Spanish Empire", "Sasanian Empire|sasanian|sassanid"]
+  },
+  {
+    "id": "world-religions",
+    "category": "AP World History",
+    "text": "Name a world religion or belief system.",
+    "common": ["Christianity|christian", "Islam|muslim"],
+    "known": ["Hinduism|hindu", "Buddhism|buddhist", "Judaism|jewish"],
+    "rare": ["Sikhism|sikh", "Confucianism|confucian"],
+    "deepcut": ["Daoism|taoism|dao|tao", "Shinto|shintoism", "Jainism|jain"],
+    "perfect": ["Zoroastrianism|zoroastrian", "Bahai|bahai faith", "Animism", "Legalism", "Manichaeism"]
+  },
+  {
+    "id": "wwi-battles",
+    "category": "AP European History",
+    "text": "Name a World War I battle or campaign.",
+    "common": ["Somme|battle of the somme", "Verdun|battle of verdun"],
+    "known": ["Marne|battle of the marne|first battle of the marne", "Gallipoli|gallipoli campaign|dardanelles"],
+    "rare": ["Ypres|battle of ypres|passchendaele", "Tannenberg|battle of tannenberg"],
+    "deepcut": ["Jutland|battle of jutland", "Meuse-Argonne|meuse argonne|argonne|meuse argonne offensive"],
+    "perfect": ["Caporetto|battle of caporetto", "Cambrai|battle of cambrai", "Belleau Wood|battle of belleau wood", "Vimy Ridge|battle of vimy ridge", "Amiens|battle of amiens", "Brusilov Offensive|brusilov"]
+  },
+  {
+    "id": "wwii-battles",
+    "category": "AP World History",
+    "text": "Name a World War II battle or campaign.",
+    "common": ["D-Day|d day|normandy|battle of normandy|operation overlord", "Pearl Harbor|attack on pearl harbor"],
+    "known": ["Stalingrad|battle of stalingrad", "Midway|battle of midway", "Battle of Britain"],
+    "rare": ["Battle of the Bulge|bulge", "Iwo Jima|battle of iwo jima", "Okinawa|battle of okinawa", "Dunkirk|battle of dunkirk|dunkirk evacuation"],
+    "deepcut": ["El Alamein|battle of el alamein|alamein", "Guadalcanal|battle of guadalcanal", "Kursk|battle of kursk", "Leningrad|siege of leningrad", "Berlin|battle of berlin"],
+    "perfect": ["Leyte Gulf|battle of leyte gulf", "Coral Sea|battle of the coral sea", "Anzio|battle of anzio", "Monte Cassino|battle of monte cassino", "Operation Market Garden|market garden", "Battle of the Atlantic", "Operation Barbarossa|barbarossa"]
+  },
+  {
+    "id": "revolutions",
+    "category": "AP World History",
+    "text": "Name a historical revolution.",
+    "common": ["French Revolution|french", "American Revolution|american|revolutionary war"],
+    "known": ["Russian Revolution|russian|bolshevik revolution|october revolution", "Industrial Revolution|industrial"],
+    "rare": ["Haitian Revolution|haitian", "Glorious Revolution|glorious", "Chinese Revolution|chinese communist revolution|xinhai revolution"],
+    "deepcut": ["Mexican Revolution|mexican", "Cuban Revolution|cuban", "Iranian Revolution|iranian|islamic revolution", "Scientific Revolution|scientific"],
+    "perfect": ["Neolithic Revolution|agricultural revolution|neolithic", "Velvet Revolution|velvet", "Cultural Revolution", "Green Revolution", "Revolutions of 1848|1848 revolutions|springtime of nations", "Meiji Restoration"]
+  },
+  {
+    "id": "trade-networks",
+    "category": "AP World History",
+    "text": "Name a major historical trade network or exchange.",
+    "common": ["Silk Road|silk roads"],
+    "known": ["Indian Ocean Trade|indian ocean", "Trans-Saharan Trade|trans saharan|trans saharan trade"],
+    "rare": ["Columbian Exchange", "Atlantic Slave Trade|triangular trade|transatlantic slave trade"],
+    "deepcut": ["Hanseatic League|hansa|hanseatic", "Mediterranean Trade|mediterranean"],
+    "perfect": ["Manila Galleon Trade|manila galleons|galleon trade", "Amber Road", "Incense Route", "Tea Horse Road"]
+  },
+  {
+    "id": "tudor-monarchs",
+    "category": "AP European History",
+    "text": "Name a monarch of the Tudor dynasty.",
+    "common": ["Henry VIII|henry the eighth", "Elizabeth I|queen elizabeth i|elizabeth the first"],
+    "known": ["Mary I|bloody mary|mary tudor", "Henry VII|henry the seventh|henry tudor"],
+    "rare": ["Edward VI|edward the sixth"],
+    "perfect": ["Lady Jane Grey|jane grey"]
+  },
+  {
+    "id": "reformation-figures",
+    "category": "AP European History",
+    "text": "Name a key figure of the Protestant or Catholic Reformation.",
+    "common": ["Martin Luther|luther"],
+    "known": ["John Calvin|calvin", "Henry VIII"],
+    "rare": ["Ulrich Zwingli|zwingli", "John Knox|knox", "Ignatius of Loyola|ignatius|loyola"],
+    "deepcut": ["Jan Hus|hus|john huss", "John Wycliffe|wycliffe", "Desiderius Erasmus|erasmus", "Thomas Cranmer|cranmer"],
+    "perfect": ["Philip Melanchthon|melanchthon", "Teresa of Avila", "Pope Leo X|leo x", "Johann Tetzel|tetzel", "Thomas More|sir thomas more", "Menno Simons"]
+  },
+  {
+    "id": "enlightenment-thinkers",
+    "category": "AP European History",
+    "text": "Name an Enlightenment thinker.",
+    "common": ["John Locke|locke", "Voltaire"],
+    "known": ["Jean-Jacques Rousseau|rousseau", "Montesquieu", "Thomas Hobbes|hobbes"],
+    "rare": ["Adam Smith|smith", "Immanuel Kant|kant", "David Hume|hume"],
+    "deepcut": ["Denis Diderot|diderot", "Mary Wollstonecraft|wollstonecraft", "Cesare Beccaria|beccaria"],
+    "perfect": ["Baruch Spinoza|spinoza", "Marquis de Condorcet|condorcet", "Baron d'Holbach|holbach", "Olympe de Gouges|de gouges", "Emilie du Chatelet|du chatelet", "Gotthold Lessing|lessing", "Francois Quesnay|quesnay"]
+  },
+  {
+    "id": "renaissance-artists",
+    "category": "AP Art History",
+    "text": "Name a Renaissance artist.",
+    "common": ["Leonardo da Vinci|da vinci|leonardo", "Michelangelo|michelangelo buonarroti"],
+    "known": ["Raphael|raffaello", "Donatello"],
+    "rare": ["Sandro Botticelli|botticelli", "Titian|tiziano", "Jan van Eyck|van eyck"],
+    "deepcut": ["Albrecht Durer|durer|albrecht duerer", "Giotto|giotto di bondone", "Filippo Brunelleschi|brunelleschi", "Hieronymus Bosch|bosch"],
+    "perfect": ["Masaccio", "Pieter Bruegel|bruegel|brueghel", "Fra Angelico", "Hans Holbein|holbein", "Andrea Mantegna|mantegna", "Lorenzo Ghiberti|ghiberti", "Piero della Francesca", "Giorgione", "Tintoretto"]
+  },
+  {
+    "id": "european-treaties",
+    "category": "AP European History",
+    "text": "Name a major European treaty or peace settlement.",
+    "common": ["Treaty of Versailles|versailles"],
+    "known": ["Peace of Westphalia|westphalia|treaty of westphalia", "Congress of Vienna|vienna"],
+    "rare": ["Treaty of Paris", "Peace of Augsburg|augsburg", "Treaty of Brest-Litovsk|brest litovsk|treaty of brest litovsk"],
+    "deepcut": ["Treaty of Utrecht|utrecht", "Treaty of Tordesillas|tordesillas", "Maastricht Treaty|maastricht|treaty of maastricht"],
+    "perfect": ["Treaty of Rome", "Treaty of Nystad|nystad", "Treaty of Verdun", "Treaty of Trianon|trianon", "Locarno Treaties|locarno", "Treaty of Aix-la-Chapelle|aix la chapelle", "Treaty of Lisbon|lisbon"]
+  },
+  {
+    "id": "scientific-revolution",
+    "category": "AP European History",
+    "text": "Name a figure of the Scientific Revolution.",
+    "common": ["Isaac Newton|newton", "Galileo Galilei|galileo"],
+    "known": ["Nicolaus Copernicus|copernicus", "Johannes Kepler|kepler"],
+    "rare": ["Francis Bacon|bacon", "Rene Descartes|descartes", "Tycho Brahe|brahe|tycho"],
+    "deepcut": ["Andreas Vesalius|vesalius", "William Harvey|harvey", "Robert Boyle|boyle"],
+    "perfect": ["Antonie van Leeuwenhoek|leeuwenhoek|van leeuwenhoek", "Blaise Pascal|pascal", "Robert Hooke|hooke", "Gottfried Leibniz|leibniz", "Christiaan Huygens|huygens", "Margaret Cavendish|cavendish", "Paracelsus"]
+  },
+  {
+    "id": "french-monarchs",
+    "category": "AP European History",
+    "text": "Name a French monarch or emperor.",
+    "common": ["Louis XIV|sun king|louis the fourteenth", "Napoleon Bonaparte|napoleon|napoleon i"],
+    "known": ["Louis XVI|louis the sixteenth", "Charlemagne|charles the great"],
+    "rare": ["Louis XV|louis the fifteenth", "Henry IV|henri iv|henry of navarre", "Napoleon III|louis napoleon"],
+    "deepcut": ["Louis XIII", "Louis-Philippe|louis philippe|citizen king", "Francis I|francois i", "Charles X"],
+    "perfect": ["Hugh Capet|capet", "Philip II Augustus|philip augustus|philip ii", "Louis IX|saint louis", "Louis XVIII", "Clovis|clovis i", "Philip IV|philip the fair", "Charles VII"]
+  },
+  {
+    "id": "unification-figures",
+    "category": "AP European History",
+    "text": "Name a leader of German or Italian unification.",
+    "common": ["Otto von Bismarck|bismarck"],
+    "known": ["Giuseppe Garibaldi|garibaldi", "Camillo di Cavour|cavour|count cavour"],
+    "rare": ["Giuseppe Mazzini|mazzini", "Wilhelm I|william i|kaiser wilhelm i"],
+    "deepcut": ["Victor Emmanuel II|victor emmanuel|vittorio emanuele ii"],
+    "perfect": ["Helmuth von Moltke|moltke", "Albrecht von Roon|roon"]
+  },
+  {
+    "id": "countries-bordering-china",
+    "category": "AP Human Geography",
+    "text": "Name a country that shares a land border with China.",
+    "common": ["India", "Russia"],
+    "known": ["Mongolia", "North Korea|dprk", "Vietnam|viet nam"],
+    "rare": ["Pakistan", "Nepal", "Kazakhstan"],
+    "deepcut": ["Afghanistan", "Myanmar|burma", "Laos|lao pdr"],
+    "perfect": ["Bhutan", "Kyrgyzstan|kyrgyz republic|kirghizia", "Tajikistan"]
+  },
+  {
+    "id": "landlocked-african-countries",
+    "category": "AP Human Geography",
+    "text": "Name a landlocked country in Africa.",
+    "common": ["Ethiopia", "Chad"],
+    "known": ["Uganda", "Mali", "Niger", "Zimbabwe"],
+    "rare": ["Zambia", "Botswana", "Rwanda", "South Sudan"],
+    "deepcut": ["Burkina Faso", "Malawi", "Central African Republic|car"],
+    "perfect": ["Burundi", "Lesotho", "Eswatini|swaziland"]
+  },
+  {
+    "id": "countries-over-100-million",
+    "category": "AP Human Geography",
+    "text": "Name a country with a population over 100 million.",
+    "common": ["China", "India", "United States|usa|us|america|united states of america"],
+    "known": ["Indonesia", "Brazil", "Russia"],
+    "rare": ["Pakistan", "Nigeria", "Japan", "Mexico"],
+    "deepcut": ["Bangladesh", "Philippines", "Egypt"],
+    "perfect": ["Ethiopia", "Vietnam|viet nam", "Democratic Republic of the Congo|dr congo|drc|congo kinshasa|congo"]
+  },
+  {
+    "id": "hug-models",
+    "category": "AP Human Geography",
+    "text": "Name a model or theory from AP Human Geography.",
+    "common": ["Demographic Transition Model|dtm|demographic transition", "Von Thunen Model|von thunen|von thuenen"],
+    "known": ["Burgess Concentric Zone Model|concentric zone model|burgess model|concentric zone", "Rostow's Stages of Growth|rostow|rostows model|stages of economic growth", "Wallerstein's World Systems Theory|world systems theory|wallerstein"],
+    "rare": ["Central Place Theory|christaller", "Gravity Model", "Hoyt Sector Model|sector model|hoyt model", "Harris-Ullman Multiple Nuclei Model|multiple nuclei model|harris ullman"],
+    "deepcut": ["Weber's Least Cost Theory|least cost theory|weber", "Rank-Size Rule|rank size rule", "Malthusian Theory|malthus|malthusian", "Epidemiological Transition Model|epidemiological transition", "Ravenstein's Laws of Migration|ravenstein|laws of migration"],
+    "perfect": ["Primate City|law of the primate city", "Galactic City Model|galactic city|peripheral model", "Griffin-Ford Model|latin american city model|griffin ford", "Mackinder's Heartland Theory|heartland theory|mackinder", "Rimland Theory|rimland|spykman", "Lee's Push-Pull Model|lees model|push pull model"]
+  },
+  {
+    "id": "diffusion-types",
+    "category": "AP Human Geography",
+    "text": "Name a type of cultural diffusion.",
+    "common": ["Relocation Diffusion|relocation", "Expansion Diffusion|expansion"],
+    "known": ["Hierarchical Diffusion|hierarchical", "Contagious Diffusion|contagious"],
+    "rare": ["Stimulus Diffusion|stimulus"],
+    "perfect": ["Reverse Hierarchical Diffusion|reverse hierarchical"]
+  },
+  {
+    "id": "boundary-types",
+    "category": "AP Human Geography",
+    "text": "Name a type of political boundary.",
+    "common": ["Geometric|geometric boundary", "Physical|physical boundary|natural boundary|natural"],
+    "known": ["Cultural|cultural boundary", "Antecedent|antecedent boundary"],
+    "rare": ["Subsequent|subsequent boundary", "Superimposed|superimposed boundary"],
+    "deepcut": ["Relic|relic boundary|relict boundary"],
+    "perfect": ["Consequent|consequent boundary|ethnographic boundary"]
+  },
+  {
+    "id": "language-families",
+    "category": "AP Human Geography",
+    "text": "Name a language family.",
+    "common": ["Indo-European|indo european", "Sino-Tibetan|sino tibetan"],
+    "known": ["Afro-Asiatic|afro asiatic|afroasiatic", "Niger-Congo|niger congo"],
+    "rare": ["Austronesian", "Dravidian"],
+    "deepcut": ["Altaic", "Uralic", "Austroasiatic|austro asiatic"],
+    "perfect": ["Japonic", "Koreanic", "Tai-Kadai|tai kadai|kra dai", "Nilo-Saharan|nilo saharan", "Turkic", "Eskimo-Aleut|eskimo aleut"]
+  },
+  {
+    "id": "economic-sectors",
+    "category": "AP Human Geography",
+    "text": "Name a sector of the economy.",
+    "common": ["Primary|primary sector"],
+    "known": ["Secondary|secondary sector"],
+    "rare": ["Tertiary|tertiary sector"],
+    "deepcut": ["Quaternary|quaternary sector"],
+    "perfect": ["Quinary|quinary sector"]
+  },
+  {
+    "id": "agriculture-types",
+    "category": "AP Human Geography",
+    "text": "Name a type of agriculture.",
+    "common": ["Subsistence|subsistence agriculture|subsistence farming", "Commercial|commercial agriculture|commercial farming"],
+    "known": ["Intensive|intensive agriculture", "Extensive|extensive agriculture", "Plantation|plantation agriculture"],
+    "rare": ["Shifting Cultivation|slash and burn|swidden", "Pastoral Nomadism|nomadic herding|pastoralism", "Ranching|livestock ranching"],
+    "deepcut": ["Mixed Crop and Livestock|mixed farming", "Truck Farming|market gardening", "Dairy Farming|dairy", "Mediterranean Agriculture|mediterranean"],
+    "perfect": ["Aquaculture|fish farming", "Wet Rice|paddy farming|wet rice cultivation", "Grain Farming|commercial grain", "Organic Farming|organic", "Monoculture", "Terrace Farming|terracing"]
+  },
+  {
+    "id": "eu-member-states",
+    "category": "AP Human Geography",
+    "text": "Name a current member state of the European Union.",
+    "common": ["France", "Germany"],
+    "known": ["Italy", "Spain", "Netherlands|holland|the netherlands"],
+    "rare": ["Belgium", "Poland", "Portugal", "Sweden", "Greece", "Austria"],
+    "deepcut": ["Ireland|republic of ireland", "Denmark", "Finland", "Czech Republic|czechia", "Hungary", "Romania"],
+    "perfect": ["Luxembourg", "Malta", "Cyprus", "Estonia", "Latvia", "Lithuania", "Slovakia", "Slovenia", "Croatia", "Bulgaria"]
+  },
+  {
+    "id": "south-american-countries",
+    "category": "AP Human Geography",
+    "text": "Name a country in South America.",
+    "common": ["Brazil", "Argentina"],
+    "known": ["Chile", "Peru", "Colombia"],
+    "rare": ["Venezuela", "Ecuador", "Bolivia"],
+    "deepcut": ["Uruguay", "Paraguay"],
+    "perfect": ["Guyana", "Suriname"]
+  },
+  {
+    "id": "states-bordering-canada",
+    "category": "AP Human Geography",
+    "text": "Name a US state that borders Canada (land or water).",
+    "common": ["Washington", "Alaska", "Michigan"],
+    "known": ["New York", "Montana", "Maine"],
+    "rare": ["Minnesota", "North Dakota", "Vermont"],
+    "deepcut": ["Idaho", "New Hampshire"],
+    "perfect": ["Ohio", "Pennsylvania"]
+  },
+  {
+    "id": "southeast-asian-countries",
+    "category": "AP Human Geography",
+    "text": "Name a country in Southeast Asia.",
+    "common": ["Vietnam|viet nam", "Thailand"],
+    "known": ["Philippines", "Indonesia", "Singapore"],
+    "rare": ["Malaysia", "Cambodia"],
+    "deepcut": ["Myanmar|burma", "Laos|lao pdr"],
+    "perfect": ["Brunei", "Timor-Leste|east timor|timor leste"]
+  },
+  {
+    "id": "central-american-countries",
+    "category": "AP Human Geography",
+    "text": "Name a country in Central America.",
+    "common": ["Panama", "Costa Rica"],
+    "known": ["Guatemala", "Honduras"],
+    "rare": ["Nicaragua", "El Salvador"],
+    "perfect": ["Belize"]
+  },
+  {
+    "id": "major-rivers",
+    "category": "AP Human Geography",
+    "text": "Name one of the world's major rivers.",
+    "common": ["Nile|nile river", "Amazon|amazon river", "Mississippi|mississippi river"],
+    "known": ["Yangtze|yangtze river|chang jiang", "Ganges|ganga", "Danube"],
+    "rare": ["Mekong", "Congo|congo river", "Rhine", "Volga", "Yellow River|huang he"],
+    "deepcut": ["Tigris", "Euphrates", "Indus", "Thames", "Seine", "Missouri|missouri river", "Colorado|colorado river"],
+    "perfect": ["Zambezi", "Niger|niger river", "Orinoco", "Rio Grande", "St. Lawrence|saint lawrence|st lawrence river", "Ob", "Lena", "Yenisei", "Murray", "Jordan|jordan river", "Tiber", "Parana"]
+  },
+  {
+    "id": "mountain-ranges",
+    "category": "AP Human Geography",
+    "text": "Name a major mountain range.",
+    "common": ["Himalayas|himalaya", "Rocky Mountains|rockies|rocky mountains"],
+    "known": ["Andes", "Alps", "Appalachian Mountains|appalachians|appalachian"],
+    "rare": ["Ural Mountains|urals|ural", "Atlas Mountains|atlas", "Pyrenees", "Sierra Nevada"],
+    "deepcut": ["Carpathian Mountains|carpathians", "Cascade Range|cascades", "Caucasus Mountains|caucasus", "Hindu Kush", "Apennines"],
+    "perfect": ["Karakoram", "Zagros Mountains|zagros", "Great Dividing Range", "Drakensberg", "Tian Shan|tien shan", "Sierra Madre", "Altai Mountains|altai", "Brooks Range", "Ozark Mountains|ozarks"]
+  },
+  {
+    "id": "world-deserts",
+    "category": "AP Human Geography",
+    "text": "Name a major desert.",
+    "common": ["Sahara|sahara desert", "Gobi|gobi desert"],
+    "known": ["Mojave|mohave|mojave desert", "Kalahari|kalahari desert", "Atacama|atacama desert"],
+    "rare": ["Arabian Desert|arabian", "Sonoran Desert|sonoran", "Antarctic Desert|antarctica|antarctic"],
+    "deepcut": ["Namib|namib desert", "Thar Desert|thar|great indian desert", "Chihuahuan Desert|chihuahuan", "Great Victoria Desert|great victoria"],
+    "perfect": ["Taklamakan|taklimakan", "Patagonian Desert|patagonian", "Great Basin Desert|great basin", "Syrian Desert", "Karakum|garagum", "Arctic Desert|arctic", "Rub al Khali|empty quarter", "Simpson Desert"]
+  },
+  {
+    "id": "criteria-air-pollutants",
+    "category": "AP Environmental Science",
+    "text": "Name one of the six EPA criteria air pollutants.",
+    "common": ["Carbon Monoxide|co"],
+    "known": ["Ozone|o3|ground level ozone", "Sulfur Dioxide|so2|sulphur dioxide"],
+    "rare": ["Particulate Matter|pm|pm2 5|pm10|particulates"],
+    "deepcut": ["Nitrogen Dioxide|no2|nitrogen oxides|nox"],
+    "perfect": ["Lead|pb"]
+  },
+  {
+    "id": "greenhouse-gases",
+    "category": "AP Environmental Science",
+    "text": "Name a greenhouse gas.",
+    "common": ["Carbon Dioxide|co2", "Methane|ch4"],
+    "known": ["Water Vapor|water vapour|h2o|water"],
+    "rare": ["Nitrous Oxide|n2o|laughing gas"],
+    "deepcut": ["Ozone|o3", "Chlorofluorocarbons|cfcs|cfc|chlorofluorocarbon"],
+    "perfect": ["Hydrofluorocarbons|hfcs|hfc", "Sulfur Hexafluoride|sf6", "Perfluorocarbons|pfcs", "Nitrogen Trifluoride|nf3"]
+  },
+  {
+    "id": "biomes",
+    "category": "AP Environmental Science",
+    "text": "Name a biome.",
+    "common": ["Tropical Rainforest|rainforest|tropical rain forest", "Desert"],
+    "known": ["Tundra", "Taiga|boreal forest|coniferous forest"],
+    "rare": ["Temperate Deciduous Forest|deciduous forest|temperate forest", "Grassland|temperate grassland|prairie|steppe", "Savanna|savannah|tropical grassland"],
+    "deepcut": ["Chaparral|shrubland|mediterranean shrubland", "Temperate Rainforest|temperate rain forest"],
+    "perfect": ["Coral Reef", "Estuary", "Wetland|wetlands|marsh|swamp", "Alpine|alpine tundra", "Open Ocean|pelagic|marine"]
+  },
+  {
+    "id": "biogeochemical-cycles",
+    "category": "AP Environmental Science",
+    "text": "Name a biogeochemical cycle.",
+    "common": ["Water Cycle|water|hydrologic cycle|hydrological cycle"],
+    "known": ["Carbon Cycle|carbon"],
+    "rare": ["Nitrogen Cycle|nitrogen"],
+    "deepcut": ["Phosphorus Cycle|phosphorus"],
+    "perfect": ["Sulfur Cycle|sulfur|sulphur cycle", "Oxygen Cycle|oxygen"]
+  },
+  {
+    "id": "environmental-laws",
+    "category": "AP Environmental Science",
+    "text": "Name a major environmental law or international agreement.",
+    "common": ["Clean Air Act|caa", "Clean Water Act|cwa"],
+    "known": ["Endangered Species Act|esa", "Paris Agreement|paris climate agreement|paris accord"],
+    "rare": ["Kyoto Protocol|kyoto", "Montreal Protocol|montreal", "Safe Drinking Water Act|sdwa"],
+    "deepcut": ["CERCLA|superfund|superfund act", "National Environmental Policy Act|nepa", "RCRA|resource conservation and recovery act"],
+    "perfect": ["CITES", "Lacey Act", "FIFRA", "TSCA|toxic substances control act", "Marine Mammal Protection Act|mmpa", "Wilderness Act", "Basel Convention", "Ramsar Convention|ramsar"]
+  },
+  {
+    "id": "erikson-stages",
+    "category": "AP Psychology",
+    "text": "Name one of Erikson's stages of psychosocial development.",
+    "common": ["Trust vs. Mistrust|trust vs mistrust|trust versus mistrust|trust", "Identity vs. Role Confusion|identity vs role confusion|identity versus role confusion|identity"],
+    "known": ["Intimacy vs. Isolation|intimacy vs isolation|intimacy versus isolation|intimacy", "Industry vs. Inferiority|industry vs inferiority|industry versus inferiority|industry"],
+    "rare": ["Autonomy vs. Shame and Doubt|autonomy vs shame and doubt|autonomy vs shame|autonomy", "Integrity vs. Despair|integrity vs despair|integrity versus despair|integrity"],
+    "deepcut": ["Initiative vs. Guilt|initiative vs guilt|initiative versus guilt|initiative"],
+    "perfect": ["Generativity vs. Stagnation|generativity vs stagnation|generativity versus stagnation|generativity"]
+  },
+  {
+    "id": "big-five-traits",
+    "category": "AP Psychology",
+    "text": "Name one of the Big Five personality traits.",
+    "common": ["Extraversion|extroversion"],
+    "known": ["Openness|openness to experience", "Neuroticism"],
+    "rare": ["Agreeableness"],
+    "perfect": ["Conscientiousness"]
+  },
+  {
+    "id": "defense-mechanisms",
+    "category": "AP Psychology",
+    "text": "Name a Freudian defense mechanism.",
+    "common": ["Denial", "Repression"],
+    "known": ["Projection", "Displacement"],
+    "rare": ["Rationalization", "Regression", "Sublimation"],
+    "deepcut": ["Reaction Formation"],
+    "perfect": ["Intellectualization", "Compensation", "Undoing", "Identification", "Suppression"]
+  },
+  {
+    "id": "brain-structures",
+    "category": "AP Psychology",
+    "text": "Name a structure or region of the human brain.",
+    "common": ["Frontal Lobe|frontal", "Cerebellum", "Amygdala"],
+    "known": ["Hippocampus", "Hypothalamus", "Thalamus", "Cerebrum|cerebral cortex|cortex"],
+    "rare": ["Medulla|medulla oblongata", "Occipital Lobe|occipital", "Temporal Lobe|temporal", "Parietal Lobe|parietal", "Corpus Callosum"],
+    "deepcut": ["Pons", "Brainstem|brain stem", "Broca's Area|brocas area|broca", "Wernicke's Area|wernickes area|wernicke", "Prefrontal Cortex"],
+    "perfect": ["Reticular Formation|reticular activating system", "Basal Ganglia", "Motor Cortex", "Somatosensory Cortex", "Pituitary Gland|pituitary", "Limbic System", "Cingulate Cortex|cingulate gyrus", "Pineal Gland|pineal", "Nucleus Accumbens"]
+  },
+  {
+    "id": "neurotransmitters",
+    "category": "AP Psychology",
+    "text": "Name a neurotransmitter.",
+    "common": ["Dopamine", "Serotonin"],
+    "known": ["Acetylcholine|ach", "GABA|gamma aminobutyric acid"],
+    "rare": ["Glutamate", "Norepinephrine|noradrenaline", "Endorphins|endorphin"],
+    "deepcut": ["Epinephrine|adrenaline", "Substance P"],
+    "perfect": ["Histamine", "Glycine", "Oxytocin", "Anandamide", "Adenosine"]
+  },
+  {
+    "id": "psychological-disorders",
+    "category": "AP Psychology",
+    "text": "Name a psychological disorder from the DSM.",
+    "common": ["Major Depressive Disorder|depression|mdd", "Generalized Anxiety Disorder|gad|anxiety"],
+    "known": ["Schizophrenia", "Bipolar Disorder|bipolar|manic depression", "Obsessive-Compulsive Disorder|ocd|obsessive compulsive disorder"],
+    "rare": ["PTSD|post traumatic stress disorder", "ADHD|attention deficit hyperactivity disorder", "Panic Disorder", "Anorexia Nervosa|anorexia"],
+    "deepcut": ["Bulimia Nervosa|bulimia", "Autism Spectrum Disorder|autism|asd", "Dissociative Identity Disorder|did|multiple personality disorder", "Specific Phobia|phobia"],
+    "perfect": ["Antisocial Personality Disorder|antisocial", "Borderline Personality Disorder|bpd|borderline", "Agoraphobia", "Social Anxiety Disorder|social phobia", "Conversion Disorder", "Narcissistic Personality Disorder|npd", "Binge Eating Disorder", "Dysthymia|persistent depressive disorder", "Hoarding Disorder"]
+  },
+  {
+    "id": "sleep-disorders",
+    "category": "AP Psychology",
+    "text": "Name a sleep disorder.",
+    "common": ["Insomnia"],
+    "known": ["Narcolepsy", "Sleep Apnea|apnea|obstructive sleep apnea"],
+    "rare": ["Sleepwalking|somnambulism", "Night Terrors|sleep terrors"],
+    "perfect": ["REM Sleep Behavior Disorder|rem behavior disorder", "Restless Legs Syndrome|rls", "Sleep Paralysis", "Hypersomnia", "Bruxism"]
+  },
+  {
+    "id": "research-methods",
+    "category": "AP Psychology",
+    "text": "Name a research method used in psychology.",
+    "common": ["Experiment|experimental method|controlled experiment", "Survey"],
+    "known": ["Case Study", "Naturalistic Observation|observation"],
+    "rare": ["Correlational Study|correlation|correlational research", "Longitudinal Study|longitudinal"],
+    "deepcut": ["Cross-Sectional Study|cross sectional", "Meta-Analysis|meta analysis"],
+    "perfect": ["Twin Study|twin studies", "Quasi-Experiment|quasi experimental", "Interview", "Focus Group", "Cross-Sequential Study|cross sequential"]
+  },
+  {
+    "id": "gestalt-principles",
+    "category": "AP Psychology",
+    "text": "Name a Gestalt principle of perception.",
+    "common": ["Proximity", "Similarity"],
+    "known": ["Closure", "Continuity|good continuation"],
+    "rare": ["Figure-Ground|figure ground"],
+    "deepcut": ["Connectedness|uniform connectedness", "Common Fate"],
+    "perfect": ["Pragnanz|law of pragnanz|simplicity|good figure", "Symmetry", "Common Region"]
+  },
+  {
+    "id": "unemployment-types",
+    "category": "AP Macroeconomics",
+    "text": "Name a type of unemployment.",
+    "common": ["Structural|structural unemployment"],
+    "known": ["Frictional|frictional unemployment", "Cyclical|cyclical unemployment"],
+    "rare": ["Seasonal|seasonal unemployment"],
+    "perfect": ["Technological|technological unemployment", "Hidden Unemployment|discouraged workers|hidden"]
+  },
+  {
+    "id": "gdp-components",
+    "category": "AP Macroeconomics",
+    "text": "Name a component of GDP in the expenditure approach.",
+    "common": ["Consumption|consumer spending|c"],
+    "known": ["Investment|i|business investment"],
+    "rare": ["Government Spending|government purchases|g|government"],
+    "perfect": ["Net Exports|xn|nx|exports minus imports|exports"]
+  },
+  {
+    "id": "economic-indicators",
+    "category": "AP Macroeconomics",
+    "text": "Name a macroeconomic indicator.",
+    "common": ["GDP|gross domestic product", "Unemployment Rate|unemployment"],
+    "known": ["Inflation Rate|inflation", "CPI|consumer price index"],
+    "rare": ["GDP Deflator|deflator", "Real GDP", "Interest Rates|interest rate"],
+    "deepcut": ["GNP|gross national product", "PPI|producer price index", "Labor Force Participation Rate|lfpr|labor force participation"],
+    "perfect": ["Consumer Confidence Index|consumer confidence", "Balance of Trade|trade balance|trade deficit", "Nominal GDP", "GDP per Capita|per capita gdp", "Money Supply|m1|m2", "Gini Coefficient|gini"]
+  },
+  {
+    "id": "demand-determinants",
+    "category": "AP Microeconomics",
+    "text": "Name a determinant (shifter) of demand.",
+    "common": ["Income|consumer income", "Tastes and Preferences|tastes|preferences"],
+    "known": ["Price of Substitutes|substitutes", "Price of Complements|complements"],
+    "rare": ["Expectations|future expectations|consumer expectations"],
+    "deepcut": ["Number of Buyers|number of consumers|population"],
+    "perfect": ["Price of Related Goods|related goods"]
+  },
+  {
+    "id": "supply-determinants",
+    "category": "AP Microeconomics",
+    "text": "Name a determinant (shifter) of supply.",
+    "common": ["Technology", "Input Prices|resource prices|cost of inputs|resource costs|input costs"],
+    "known": ["Number of Sellers|number of producers|number of firms"],
+    "rare": ["Taxes|taxes and subsidies", "Subsidies", "Expectations|producer expectations"],
+    "deepcut": ["Government Regulation|regulation|regulations"],
+    "perfect": ["Prices of Other Goods|other goods prices|price of related goods", "Natural Disasters|weather"]
+  },
+  {
+    "id": "economists",
+    "category": "AP Macroeconomics",
+    "text": "Name a famous economist.",
+    "common": ["Adam Smith|smith", "John Maynard Keynes|keynes"],
+    "known": ["Milton Friedman|friedman", "Karl Marx|marx"],
+    "rare": ["David Ricardo|ricardo", "Friedrich Hayek|hayek", "Thomas Malthus|malthus"],
+    "deepcut": ["Paul Samuelson|samuelson", "Joseph Schumpeter|schumpeter", "Paul Krugman|krugman", "Ben Bernanke|bernanke", "Alfred Marshall|marshall"],
+    "perfect": ["Thorstein Veblen|veblen", "John Kenneth Galbraith|galbraith", "Joseph Stiglitz|stiglitz", "Vilfredo Pareto|pareto", "Ronald Coase|coase", "Arthur Laffer|laffer", "A. W. Phillips|phillips|bill phillips", "Ludwig von Mises|mises", "Amartya Sen", "Gary Becker|becker"]
+  },
+  {
+    "id": "types-of-goods",
+    "category": "AP Microeconomics",
+    "text": "Name a type or category of economic good.",
+    "common": ["Normal Good|normal", "Inferior Good|inferior"],
+    "known": ["Substitute|substitutes|substitute goods", "Complement|complements|complementary goods", "Public Good|public goods"],
+    "rare": ["Private Good|private goods", "Luxury Good|luxury", "Necessity|necessities"],
+    "deepcut": ["Common Resource|common pool resource|common resources", "Giffen Good|giffen"],
+    "perfect": ["Veblen Good|veblen", "Club Good|toll good|club goods", "Merit Good", "Demerit Good", "Capital Good|capital goods", "Durable Good|durable goods"]
+  },
+  {
+    "id": "market-failures",
+    "category": "AP Microeconomics",
+    "text": "Name a cause or type of market failure.",
+    "common": ["Externalities|externality", "Public Goods|public good"],
+    "known": ["Negative Externality|negative externalities", "Positive Externality|positive externalities"],
+    "rare": ["Monopoly Power|market power|monopoly", "Free Rider Problem|free rider|free riders"],
+    "deepcut": ["Tragedy of the Commons", "Information Asymmetry|asymmetric information|imperfect information"],
+    "perfect": ["Adverse Selection", "Moral Hazard", "Deadweight Loss", "Principal-Agent Problem|principal agent problem"]
+  },
+  {
+    "id": "econ-graphs",
+    "category": "AP Macroeconomics",
+    "text": "Name a curve or graph model used in AP Economics.",
+    "common": ["Supply and Demand|supply|demand|supply curve|demand curve", "Production Possibilities Curve|ppc|ppf|production possibilities frontier"],
+    "known": ["Aggregate Demand|ad", "Aggregate Supply|as|sras|lras|short run aggregate supply|long run aggregate supply", "Phillips Curve|phillips"],
+    "rare": ["Money Market|money market graph", "Loanable Funds Market|loanable funds", "Marginal Cost Curve|marginal cost|mc"],
+    "deepcut": ["Foreign Exchange Market|forex market|foreign exchange", "Average Total Cost|atc|average total cost curve", "Lorenz Curve|lorenz"],
+    "perfect": ["Laffer Curve|laffer", "Marginal Revenue Curve|marginal revenue|mr", "Indifference Curve", "Kinked Demand Curve", "Average Variable Cost|avc", "Marginal Revenue Product|mrp"]
+  },
+  {
+    "id": "functions-of-money",
+    "category": "AP Macroeconomics",
+    "text": "Name a function of money.",
+    "common": ["Medium of Exchange"],
+    "known": ["Store of Value"],
+    "rare": ["Unit of Account|measure of value|standard of value"],
+    "perfect": ["Standard of Deferred Payment"]
+  },
+  {
+    "id": "logical-fallacies",
+    "category": "AP English",
+    "text": "Name a logical fallacy.",
+    "common": ["Ad Hominem", "Straw Man|strawman"],
+    "known": ["Slippery Slope", "Bandwagon|bandwagon appeal|appeal to popularity|ad populum", "False Dilemma|either or|false dichotomy|black and white"],
+    "rare": ["Red Herring", "Circular Reasoning|begging the question|circular argument", "Hasty Generalization", "Appeal to Authority|false authority"],
+    "deepcut": ["Post Hoc|post hoc ergo propter hoc|false cause", "Appeal to Emotion|appeal to pity|ad misericordiam", "Tu Quoque|whataboutism", "Non Sequitur"],
+    "perfect": ["Appeal to Ignorance|ad ignorantiam", "No True Scotsman", "Equivocation", "Appeal to Tradition", "Loaded Question", "Genetic Fallacy", "Sunk Cost Fallacy|sunk cost", "Texas Sharpshooter", "Appeal to Nature", "Middle Ground|golden mean fallacy"]
+  },
+  {
+    "id": "rhetorical-appeals",
+    "category": "AP English",
+    "text": "Name one of the rhetorical appeals.",
+    "common": ["Pathos"],
+    "known": ["Ethos"],
+    "rare": ["Logos"],
+    "perfect": ["Kairos"]
+  },
+  {
+    "id": "poetic-forms",
+    "category": "AP English",
+    "text": "Name a poetic form.",
+    "common": ["Sonnet", "Haiku"],
+    "known": ["Limerick", "Free Verse", "Ode"],
+    "rare": ["Ballad", "Elegy", "Epic|epic poem"],
+    "deepcut": ["Villanelle", "Blank Verse", "Sestina", "Dramatic Monologue"],
+    "perfect": ["Ghazal", "Pantoum", "Tanka", "Terza Rima", "Cinquain", "Acrostic", "Rondeau", "Triolet", "Ekphrasis|ekphrastic poem", "Prose Poem"]
+  },
+  {
+    "id": "metrical-feet",
+    "category": "AP English",
+    "text": "Name a type of metrical foot in poetry.",
+    "common": ["Iamb|iambic|iambic pentameter"],
+    "known": ["Trochee|trochaic"],
+    "rare": ["Anapest|anapaest|anapestic"],
+    "deepcut": ["Dactyl|dactylic", "Spondee|spondaic"],
+    "perfect": ["Pyrrhic", "Amphibrach", "Amphimacer|cretic"]
+  },
+  {
+    "id": "harlem-renaissance-writers",
+    "category": "AP English",
+    "text": "Name a writer of the Harlem Renaissance.",
+    "common": ["Langston Hughes|hughes"],
+    "known": ["Zora Neale Hurston|hurston", "Claude McKay|mckay"],
+    "rare": ["Countee Cullen|cullen", "W.E.B. Du Bois|du bois|web du bois|w e b du bois", "Jean Toomer|toomer"],
+    "deepcut": ["Nella Larsen|larsen", "Alain Locke|locke", "James Weldon Johnson"],
+    "perfect": ["Arna Bontemps|bontemps", "Jessie Redmon Fauset|fauset|jessie fauset", "Wallace Thurman|thurman", "Georgia Douglas Johnson", "Sterling Brown", "Rudolph Fisher"]
+  },
+  {
+    "id": "narrative-point-of-view",
+    "category": "AP English",
+    "text": "Name a narrative point of view.",
+    "common": ["First Person|1st person|first person point of view"],
+    "known": ["Third Person Limited|third person limited|3rd person limited", "Third Person Omniscient|omniscient|3rd person omniscient"],
+    "rare": ["Second Person|2nd person"],
+    "deepcut": ["Third Person Objective|objective|dramatic point of view"],
+    "perfect": ["Unreliable Narrator", "Stream of Consciousness", "Multiple Narrators|multiple points of view"]
+  },
+  {
+    "id": "shakespeare-plays",
+    "category": "AP English",
+    "text": "Name a play by William Shakespeare.",
+    "common": ["Romeo and Juliet|romeo juliet", "Hamlet", "Macbeth"],
+    "known": ["Othello", "King Lear|lear", "A Midsummer Night's Dream|midsummer nights dream|midsummer", "Julius Caesar"],
+    "rare": ["The Tempest", "Twelfth Night", "Much Ado About Nothing", "The Merchant of Venice|merchant of venice", "The Taming of the Shrew|taming of the shrew"],
+    "deepcut": ["As You Like It", "Richard III", "Antony and Cleopatra", "Henry V", "Titus Andronicus", "The Winter's Tale|winters tale", "Coriolanus", "Measure for Measure"],
+    "perfect": ["Richard II", "Henry IV, Part 1|henry iv part 1|henry iv part one|1 henry iv|henry iv", "Henry IV, Part 2|henry iv part 2|henry iv part two|2 henry iv", "Henry VI, Part 1|henry vi part 1|henry vi part one|henry vi", "Henry VI, Part 2|henry vi part 2|henry vi part two", "Henry VI, Part 3|henry vi part 3|henry vi part three", "Henry VIII", "King John", "Troilus and Cressida", "Timon of Athens", "Pericles|pericles prince of tyre", "Cymbeline", "All's Well That Ends Well", "The Comedy of Errors|comedy of errors", "Love's Labour's Lost|loves labours lost|loves labors lost", "The Two Gentlemen of Verona|two gentlemen of verona", "The Merry Wives of Windsor|merry wives of windsor", "The Two Noble Kinsmen|two noble kinsmen"]
+  },
+  {
+    "id": "ap-lit-novels",
+    "category": "AP English",
+    "text": "Name a novel frequently cited on the AP Literature open question.",
+    "common": ["The Great Gatsby|great gatsby|gatsby", "To Kill a Mockingbird"],
+    "known": ["1984|nineteen eighty four", "Frankenstein", "Pride and Prejudice", "The Scarlet Letter|scarlet letter"],
+    "rare": ["Beloved", "Jane Eyre", "Wuthering Heights", "Their Eyes Were Watching God|their eyes", "Invisible Man", "Heart of Darkness", "Crime and Punishment"],
+    "deepcut": ["The Grapes of Wrath|grapes of wrath", "Brave New World", "Things Fall Apart", "Catch-22|catch twenty two", "The Awakening", "Moby-Dick|moby dick", "Great Expectations", "Lord of the Flies"],
+    "perfect": ["One Hundred Years of Solitude", "Song of Solomon", "The Sound and the Fury", "As I Lay Dying", "Mrs. Dalloway|mrs dalloway", "Native Son", "Wide Sargasso Sea", "The Color Purple|color purple", "A Tale of Two Cities|tale of two cities", "Light in August", "Jude the Obscure", "The Bluest Eye|bluest eye", "Middlemarch", "Sula", "Ceremony"]
+  },
+  {
+    "id": "music-intervals",
+    "category": "AP Music Theory",
+    "text": "Name a musical interval.",
+    "common": ["Perfect Fifth|p5|fifth", "Octave|perfect octave|p8"],
+    "known": ["Major Third|major 3rd", "Perfect Fourth|p4|fourth"],
+    "rare": ["Minor Third|minor 3rd", "Major Second|major 2nd|whole step|whole tone", "Minor Second|minor 2nd|half step|semitone"],
+    "deepcut": ["Tritone|augmented fourth|diminished fifth", "Major Sixth|major 6th", "Minor Seventh|minor 7th"],
+    "perfect": ["Major Seventh|major 7th", "Minor Sixth|minor 6th", "Unison|perfect unison", "Augmented Second|augmented 2nd", "Diminished Seventh|diminished 7th"]
+  },
+  {
+    "id": "tempo-markings",
+    "category": "AP Music Theory",
+    "text": "Name an Italian tempo marking.",
+    "common": ["Allegro", "Andante"],
+    "known": ["Adagio", "Presto", "Largo"],
+    "rare": ["Moderato", "Lento", "Allegretto"],
+    "deepcut": ["Vivace", "Grave", "Andantino", "Prestissimo"],
+    "perfect": ["Larghetto", "Adagietto", "Lentissimo", "Allegrissimo", "Accelerando", "Ritardando|rit", "Rubato|tempo rubato"]
+  },
+  {
+    "id": "orchestra-instruments",
+    "category": "AP Music Theory",
+    "text": "Name an instrument found in a symphony orchestra.",
+    "common": ["Violin", "Cello|violoncello", "Flute"],
+    "known": ["Trumpet", "Clarinet", "Viola", "Double Bass|bass|contrabass|upright bass"],
+    "rare": ["Oboe", "Bassoon", "French Horn|horn", "Trombone", "Timpani|kettle drums"],
+    "deepcut": ["Tuba", "Harp", "Piccolo", "Snare Drum", "Cymbals"],
+    "perfect": ["English Horn|cor anglais", "Contrabassoon|double bassoon", "Celesta", "Glockenspiel", "Bass Clarinet", "Triangle", "Xylophone", "Tubular Bells|chimes", "Bass Drum", "Piano"]
+  },
+  {
+    "id": "classical-composers",
+    "category": "AP Music Theory",
+    "text": "Name a composer from the Baroque, Classical, or Romantic era.",
+    "common": ["Ludwig van Beethoven|beethoven", "Wolfgang Amadeus Mozart|mozart"],
+    "known": ["Johann Sebastian Bach|bach|js bach", "Frederic Chopin|chopin", "Pyotr Ilyich Tchaikovsky|tchaikovsky"],
+    "rare": ["Antonio Vivaldi|vivaldi", "Joseph Haydn|haydn", "George Frideric Handel|handel", "Johannes Brahms|brahms"],
+    "deepcut": ["Franz Schubert|schubert", "Franz Liszt|liszt", "Richard Wagner|wagner", "Felix Mendelssohn|mendelssohn", "Giuseppe Verdi|verdi", "Robert Schumann|schumann"],
+    "perfect": ["Antonin Dvorak|dvorak", "Hector Berlioz|berlioz", "Gustav Mahler|mahler", "Claudio Monteverdi|monteverdi", "Henry Purcell|purcell", "Christoph Willibald Gluck|gluck", "Giacomo Puccini|puccini", "Clara Schumann", "Edvard Grieg|grieg", "Georges Bizet|bizet", "Gioachino Rossini|rossini", "Camille Saint-Saens|saint saens", "Jean-Philippe Rameau|rameau", "Niccolo Paganini|paganini"]
+  },
+  {
+    "id": "musical-textures",
+    "category": "AP Music Theory",
+    "text": "Name a type of musical texture.",
+    "common": ["Monophony|monophonic"],
+    "known": ["Homophony|homophonic"],
+    "rare": ["Polyphony|polyphonic|counterpoint|contrapuntal"],
+    "perfect": ["Heterophony|heterophonic", "Homorhythmic|homorhythm"]
+  },
+  {
+    "id": "cadences",
+    "category": "AP Music Theory",
+    "text": "Name a type of harmonic cadence.",
+    "common": ["Authentic Cadence|perfect authentic cadence|pac|authentic|perfect cadence"],
+    "known": ["Half Cadence|half|hc|imperfect cadence"],
+    "rare": ["Plagal Cadence|plagal|amen cadence"],
+    "deepcut": ["Deceptive Cadence|deceptive|interrupted cadence"],
+    "perfect": ["Imperfect Authentic Cadence|iac", "Phrygian Half Cadence|phrygian cadence"]
+  },
+  {
+    "id": "spanish-tenses",
+    "category": "AP Spanish",
+    "text": "Name a Spanish verb tense or mood (in English).",
+    "common": ["Present|present tense|presente", "Preterite|preterit|preterito"],
+    "known": ["Imperfect|imperfecto", "Future|futuro"],
+    "rare": ["Conditional|condicional", "Present Subjunctive|subjunctive|subjuntivo"],
+    "deepcut": ["Imperative|commands|imperativo", "Present Perfect|preterito perfecto", "Imperfect Subjunctive"],
+    "perfect": ["Pluperfect|past perfect|pluscuamperfecto", "Future Perfect", "Conditional Perfect", "Present Progressive|progressive", "Pluperfect Subjunctive"]
+  },
+  {
+    "id": "spanish-speaking-countries",
+    "category": "AP Spanish",
+    "text": "Name a country where Spanish is an official language.",
+    "common": ["Mexico", "Spain"],
+    "known": ["Argentina", "Colombia", "Peru", "Cuba"],
+    "rare": ["Chile", "Venezuela", "Ecuador", "Guatemala", "Bolivia"],
+    "deepcut": ["Dominican Republic", "Honduras", "El Salvador", "Nicaragua", "Costa Rica", "Panama"],
+    "perfect": ["Paraguay", "Uruguay", "Equatorial Guinea", "Puerto Rico"]
+  },
+  {
+    "id": "french-speaking-countries",
+    "category": "AP French",
+    "text": "Name a country where French is an official language.",
+    "common": ["France", "Canada"],
+    "known": ["Belgium", "Switzerland", "Haiti"],
+    "rare": ["Senegal", "Ivory Coast|cote divoire", "Luxembourg", "Monaco"],
+    "deepcut": ["Democratic Republic of the Congo|drc|dr congo|congo kinshasa", "Cameroon", "Madagascar", "Rwanda"],
+    "perfect": ["Republic of the Congo|congo|congo brazzaville", "Benin", "Togo", "Chad", "Gabon", "Burundi", "Guinea", "Djibouti", "Comoros", "Seychelles", "Vanuatu", "Central African Republic|car", "Equatorial Guinea"]
+  },
+  {
+    "id": "latin-phrases",
+    "category": "AP Latin",
+    "text": "Name a Latin phrase commonly used in English.",
+    "common": ["Carpe Diem", "Et Cetera|etc|etcetera"],
+    "known": ["Quid Pro Quo", "Status Quo", "Ad Hoc", "Vice Versa", "Per Se"],
+    "rare": ["Bona Fide", "De Facto", "Alma Mater", "Mea Culpa", "Pro Bono", "Alter Ego", "Veni Vidi Vici"],
+    "deepcut": ["Habeas Corpus", "E Pluribus Unum", "Tabula Rasa", "Persona Non Grata", "Ad Nauseam", "Caveat Emptor", "Magnum Opus", "Et Tu Brute", "Modus Operandi|mo"],
+    "perfect": ["Cogito Ergo Sum", "Ipso Facto", "Prima Facie", "Sine Qua Non", "In Loco Parentis", "Deus Ex Machina", "De Jure", "Terra Firma", "In Vitro", "Rigor Mortis", "Curriculum Vitae|cv", "Ad Infinitum", "Post Mortem", "Memento Mori", "Mutatis Mutandis", "Semper Fidelis|semper fi"]
+  },
+  {
+    "id": "roman-gods",
+    "category": "AP Latin",
+    "text": "Name a Roman god or goddess.",
+    "common": ["Jupiter", "Venus", "Mars"],
+    "known": ["Neptune", "Juno", "Mercury", "Apollo"],
+    "rare": ["Minerva", "Diana", "Pluto", "Cupid"],
+    "deepcut": ["Vulcan", "Bacchus", "Saturn", "Ceres", "Janus", "Vesta"],
+    "perfect": ["Proserpina", "Aurora", "Fortuna", "Faunus", "Bellona", "Terminus", "Quirinus", "Sol", "Luna", "Vertumnus", "Pomona", "Orcus"]
+  },
+  {
+    "id": "seven-hills-of-rome",
+    "category": "AP Latin",
+    "text": "Name one of the Seven Hills of Rome.",
+    "common": ["Palatine|palatine hill"],
+    "known": ["Capitoline|capitoline hill|capitol"],
+    "rare": ["Aventine|aventine hill"],
+    "deepcut": ["Esquiline|esquiline hill", "Quirinal|quirinal hill"],
+    "perfect": ["Caelian|caelian hill", "Viminal|viminal hill"]
+  },
+  {
+    "id": "five-good-emperors",
+    "category": "AP Latin",
+    "text": "Name one of Rome's Five Good Emperors.",
+    "common": ["Marcus Aurelius|aurelius"],
+    "known": ["Hadrian"],
+    "rare": ["Trajan"],
+    "deepcut": ["Antoninus Pius|antoninus"],
+    "perfect": ["Nerva"]
+  },
+  {
+    "id": "latin-authors",
+    "category": "AP Latin",
+    "text": "Name a classical Latin author.",
+    "common": ["Virgil|vergil|publius vergilius maro", "Cicero"],
+    "known": ["Ovid", "Julius Caesar|caesar"],
+    "rare": ["Catullus", "Horace", "Livy", "Seneca"],
+    "deepcut": ["Tacitus", "Pliny the Elder|pliny", "Pliny the Younger", "Lucretius", "Juvenal"],
+    "perfect": ["Martial", "Sallust", "Suetonius", "Plautus", "Terence", "Propertius", "Tibullus", "Apuleius", "Petronius", "Lucan", "Statius", "Cato the Elder|cato", "Quintilian"]
+  },
+  {
+    "id": "architectural-styles",
+    "category": "AP Art History",
+    "text": "Name an architectural style.",
+    "common": ["Gothic|gothic architecture", "Baroque"],
+    "known": ["Romanesque", "Neoclassical|neoclassicism", "Art Deco", "Renaissance"],
+    "rare": ["Brutalism|brutalist", "Byzantine", "Victorian", "Modernism|modernist|modern"],
+    "deepcut": ["Bauhaus|international style", "Postmodernism|postmodern", "Art Nouveau", "Beaux-Arts|beaux arts", "Gothic Revival|neo gothic"],
+    "perfect": ["Palladian", "Georgian", "Greek Revival", "Tudor", "Craftsman", "Rococo", "Deconstructivism", "Mughal", "Prairie School|prairie style", "Churrigueresque"]
+  },
+  {
+    "id": "column-orders",
+    "category": "AP Art History",
+    "text": "Name a classical order of columns.",
+    "common": ["Doric"],
+    "known": ["Ionic"],
+    "rare": ["Corinthian"],
+    "deepcut": ["Tuscan"],
+    "perfect": ["Composite"]
+  },
+  {
+    "id": "impressionist-painters",
+    "category": "AP Art History",
+    "text": "Name an Impressionist or Post-Impressionist painter.",
+    "common": ["Claude Monet|monet", "Vincent van Gogh|van gogh"],
+    "known": ["Pierre-Auguste Renoir|renoir", "Edgar Degas|degas", "Edouard Manet|manet"],
+    "rare": ["Paul Cezanne|cezanne", "Paul Gauguin|gauguin", "Georges Seurat|seurat"],
+    "deepcut": ["Camille Pissarro|pissarro", "Mary Cassatt|cassatt", "Berthe Morisot|morisot", "Henri de Toulouse-Lautrec|toulouse lautrec"],
+    "perfect": ["Alfred Sisley|sisley", "Gustave Caillebotte|caillebotte", "Paul Signac|signac", "Frederic Bazille|bazille", "Henri Rousseau|rousseau"]
+  },
+  {
+    "id": "art-media",
+    "category": "AP Art History",
+    "text": "Name an art medium or technique.",
+    "common": ["Oil Paint|oil|oil painting", "Watercolor|watercolour"],
+    "known": ["Fresco", "Acrylic|acrylic paint", "Charcoal"],
+    "rare": ["Tempera|egg tempera", "Pastel", "Mosaic", "Collage"],
+    "deepcut": ["Woodcut|woodblock print", "Etching", "Lithography|lithograph", "Gouache", "Chiaroscuro", "Sfumato"],
+    "perfect": ["Encaustic", "Engraving", "Silkscreen|screen printing", "Impasto", "Cloisonne", "Tenebrism", "Intaglio", "Linocut", "Trompe l'oeil|trompe loeil"]
+  },
+  {
+    "id": "mutation-types",
+    "category": "AP Biology",
+    "text": "Name a type of genetic mutation.",
+    "common": ["Point Mutation|point", "Deletion"],
+    "known": ["Insertion", "Substitution", "Frameshift|frameshift mutation"],
+    "rare": ["Missense|missense mutation", "Nonsense|nonsense mutation", "Silent|silent mutation"],
+    "deepcut": ["Duplication", "Inversion", "Translocation"],
+    "perfect": ["Nondisjunction", "Aneuploidy", "Polyploidy", "Transposition|jumping genes"]
+  },
+  {
+    "id": "inheritance-patterns",
+    "category": "AP Biology",
+    "text": "Name a pattern of inheritance.",
+    "common": ["Complete Dominance|dominant|dominance", "Incomplete Dominance"],
+    "known": ["Codominance", "Sex-Linked|sex linked|x linked|x linked inheritance"],
+    "rare": ["Recessive|autosomal recessive", "Polygenic|polygenic inheritance", "Multiple Alleles"],
+    "deepcut": ["Epistasis", "Pleiotropy", "Autosomal Dominant", "Linked Genes|gene linkage|linkage"],
+    "perfect": ["Mitochondrial Inheritance|maternal inheritance|mitochondrial", "Genomic Imprinting|imprinting", "Y-Linked|y linked", "Penetrance|incomplete penetrance"]
+  },
+  {
+    "id": "genetics-scientists",
+    "category": "AP Biology",
+    "text": "Name a scientist known for discoveries in genetics or DNA.",
+    "common": ["Gregor Mendel|mendel", "James Watson|watson"],
+    "known": ["Francis Crick|crick", "Rosalind Franklin|franklin"],
+    "rare": ["Thomas Hunt Morgan|morgan", "Erwin Chargaff|chargaff", "Frederick Griffith|griffith"],
+    "deepcut": ["Alfred Hershey|hershey", "Martha Chase|chase", "Oswald Avery|avery", "Barbara McClintock|mcclintock", "Maurice Wilkins|wilkins"],
+    "perfect": ["Matthew Meselson|meselson", "Franklin Stahl|stahl", "Jennifer Doudna|doudna", "Emmanuelle Charpentier|charpentier", "Kary Mullis|mullis", "Friedrich Miescher|miescher", "Hugo de Vries|de vries", "Walter Sutton|sutton", "Linus Pauling|pauling"]
+  },
+  {
+    "id": "physical-constants",
+    "category": "AP Physics",
+    "text": "Name a fundamental physical constant.",
+    "common": ["Speed of Light|c|speed of light in a vacuum", "Gravitational Constant|big g|universal gravitational constant"],
+    "known": ["Planck's Constant|plancks constant|planck constant|h", "Avogadro's Number|avogadros number|avogadro constant|avogadros constant"],
+    "rare": ["Elementary Charge|charge of an electron|e", "Boltzmann Constant|boltzmanns constant"],
+    "deepcut": ["Coulomb's Constant|coulombs constant|coulomb constant", "Gas Constant|ideal gas constant|universal gas constant|r"],
+    "perfect": ["Permittivity of Free Space|vacuum permittivity|epsilon naught|electric constant", "Permeability of Free Space|vacuum permeability|mu naught|magnetic constant", "Stefan-Boltzmann Constant|stefan boltzmann constant", "Rydberg Constant|rydberg", "Electron Mass|mass of an electron", "Fine-Structure Constant|fine structure constant"]
+  },
+  {
+    "id": "wave-phenomena",
+    "category": "AP Physics",
+    "text": "Name a wave behavior or phenomenon.",
+    "common": ["Reflection", "Refraction"],
+    "known": ["Diffraction", "Interference", "Doppler Effect|doppler|doppler shift"],
+    "rare": ["Resonance", "Polarization", "Superposition"],
+    "deepcut": ["Standing Waves|standing wave", "Dispersion", "Beats|beat frequency"],
+    "perfect": ["Total Internal Reflection", "Constructive Interference", "Destructive Interference", "Absorption", "Attenuation|damping", "Redshift"]
+  }
+]

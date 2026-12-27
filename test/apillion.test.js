@@ -4,15 +4,12 @@ const apillion = require('../backend/services/apillion');
 const app = require('../backend/app');
 
 test('prompt pool is internally consistent (valid tiers, enough answers, no duplicate ids or in-prompt collisions)', () => {
-    const pool = apillion.getAllPrompts();
     const validTiers = new Set(Object.keys(apillion.TIER_POINTS));
-
-    assert.ok(pool.length >= apillion.PROMPTS_PER_DAY * 2, 'pool should comfortably exceed one day\'s prompt count');
-
     const seenIds = new Set();
 
-    for (const prompt of pool) {
-        assert.equal(typeof prompt.id, 'string');
+    assert.ok(apillion.PROMPT_POOL.length >= apillion.PROMPTS_PER_DAY * 2, 'pool should comfortably exceed one day\'s prompt count');
+
+    for (const prompt of apillion.PROMPT_POOL) {
         assert.ok(!seenIds.has(prompt.id), `duplicate prompt id: ${prompt.id}`);
         seenIds.add(prompt.id);
 
@@ -21,102 +18,106 @@ test('prompt pool is internally consistent (valid tiers, enough answers, no dupl
         assert.ok(prompt.answers.length >= 3, `${prompt.id} has too few answers (${prompt.answers.length})`);
 
         const ownerByNormalized = new Map();
+        const ownerBySquashed = new Map();
 
         prompt.answers.forEach((answer, answerIndex) => {
             assert.ok(validTiers.has(answer.tier), `${prompt.id} has an invalid tier: ${answer.tier}`);
-            assert.ok(answer.canonical.length > 0, `${prompt.id} has an empty canonical answer`);
+            assert.ok(Array.isArray(answer.aliases), `${prompt.id} / ${answer.canonical} is missing an aliases array`);
 
-            const normalizedCandidates = new Set([answer.canonical, ...(answer.aliases || [])].map((candidate) => apillion.normalize(candidate)));
+            for (const key of new Set([answer.canonical, ...answer.aliases].map(apillion.normalize))) {
+                assert.ok(key.length > 0, `${prompt.id} / ${answer.canonical} has an alias that normalizes to nothing`);
+                const owner = ownerByNormalized.get(key);
+                assert.ok(owner === undefined || owner === answerIndex, `${prompt.id} has two different answers colliding on "${key}"`);
+                ownerByNormalized.set(key, answerIndex);
 
-            for (const normalizedCandidate of normalizedCandidates) {
-                const owner = ownerByNormalized.get(normalizedCandidate);
-                assert.ok(owner === undefined || owner === answerIndex, `${prompt.id} has two different answers colliding on "${normalizedCandidate}"`);
-                ownerByNormalized.set(normalizedCandidate, answerIndex);
+                const squashed = key.replace(/ /g, '');
+                const squashedOwner = ownerBySquashed.get(squashed);
+                assert.ok(squashedOwner === undefined || squashedOwner === answerIndex, `${prompt.id} has two different answers colliding on "${squashed}" once spaces are removed`);
+                ownerBySquashed.set(squashed, answerIndex);
             }
         });
     }
 });
 
-test('pickDailyPrompts is deterministic for a given date and returns the configured count', () => {
-    const first = apillion.pickDailyPrompts('2026-12-04');
-    const second = apillion.pickDailyPrompts('2026-12-04');
+test('prompt data file only uses known fields and tier names', () => {
+    const allowed = new Set(['id', 'category', 'text', ...Object.keys(apillion.TIER_POINTS)]);
+    const raw = require('../backend/data/apillion-prompts.json');
 
-    assert.equal(first.length, apillion.PROMPTS_PER_DAY);
-    assert.deepEqual(first.map((prompt) => prompt.id), second.map((prompt) => prompt.id));
-});
+    assert.equal(raw.length, apillion.PROMPT_POOL.length);
 
-test('pickDailyPrompts varies across different dates', () => {
-    const dayOne = apillion.pickDailyPrompts('2026-12-04').map((prompt) => prompt.id);
-    const dayTwo = apillion.pickDailyPrompts('2026-12-05').map((prompt) => prompt.id);
+    for (const entry of raw) {
+        for (const field of Object.keys(entry)) {
+            assert.ok(allowed.has(field), `${entry.id} has an unknown field: ${field}`);
+        }
 
-    assert.notDeepEqual(dayOne, dayTwo);
-});
-
-test('findPrompt only resolves prompts that belong to that date\'s set', () => {
-    const dateKey = '2026-12-04';
-    const prompts = apillion.pickDailyPrompts(dateKey);
-
-    assert.ok(apillion.findPrompt(dateKey, prompts[0].id));
-    assert.equal(apillion.findPrompt(dateKey, 'not-a-real-prompt-id'), null);
-});
-
-test('scoreGuess matches canonical answers and aliases case-and-punctuation-insensitively', () => {
-    const nobleGases = apillion.getPromptById('noble-gases');
-
-    assert.ok(nobleGases);
-
-    const exact = apillion.scoreGuess(nobleGases, 'Helium');
-    assert.equal(exact.valid, true);
-    assert.equal(exact.tier, 'common');
-    assert.equal(exact.points, 10);
-
-    const messyCase = apillion.scoreGuess(nobleGases, '  HELIUM.  ');
-    assert.equal(messyCase.valid, true);
-    assert.equal(messyCase.canonicalAnswer, 'Helium');
-
-    const alias = apillion.scoreGuess(nobleGases, 'xe');
-    assert.equal(alias.valid, true);
-    assert.equal(alias.canonicalAnswer, 'Xenon');
-
-    const invalid = apillion.scoreGuess(nobleGases, 'carbon dioxide');
-    assert.equal(invalid.valid, false);
-
-    const empty = apillion.scoreGuess(nobleGases, '   ');
-    assert.equal(empty.valid, false);
-});
-
-test('scoreGuess tolerates small typos but not short abbreviations or unrelated words', () => {
-    const nobleGases = apillion.getPromptById('noble-gases');
-    const civilWarBattles = apillion.getPromptById('civil-war-battles');
-
-    const oneLetterOff = apillion.scoreGuess(nobleGases, 'Helum');
-    assert.equal(oneLetterOff.valid, true);
-    assert.equal(oneLetterOff.canonicalAnswer, 'Helium');
-
-    const transposed = apillion.scoreGuess(civilWarBattles, 'Gettysberg');
-    assert.equal(transposed.valid, true);
-    assert.equal(transposed.canonicalAnswer, 'Gettysburg');
-
-    const tooFarOff = apillion.scoreGuess(nobleGases, 'Helicopter');
-    assert.equal(tooFarOff.valid, false);
-
-    const shortAliasTypo = apillion.scoreGuess(nobleGases, 'hw');
-    assert.equal(shortAliasTypo.valid, false);
-});
-
-test('getRandomPrompt avoids repeating the excluded prompt when alternatives exist', () => {
-    for (let attempt = 0; attempt < 25; attempt += 1) {
-        const prompt = apillion.getRandomPrompt('noble-gases');
-        assert.notEqual(prompt.id, 'noble-gases');
+        for (const tier of Object.keys(apillion.TIER_POINTS)) {
+            assert.ok(entry[tier] === undefined || (Array.isArray(entry[tier]) && entry[tier].every((answer) => typeof answer === 'string' && answer.split('|').every((part) => part.trim()))), `${entry.id} has a malformed ${tier} list`);
+        }
     }
 });
 
-test('rankForScore maps totals to the expected AP score band', () => {
-    assert.equal(apillion.rankForScore(0), 'AP Score: 1');
-    assert.equal(apillion.rankForScore(139), 'AP Score: 1');
-    assert.equal(apillion.rankForScore(140), 'AP Score: 2');
-    assert.equal(apillion.rankForScore(560), 'AP Score: 5');
-    assert.equal(apillion.rankForScore(700), 'AP Score: 5');
+test('pickDailyPrompts is deterministic per date, survives cache turnover, and never exposes answers', () => {
+    const first = apillion.pickDailyPrompts('2026-12-04').map((prompt) => prompt.id);
+    const other = apillion.pickDailyPrompts('2026-12-05').map((prompt) => prompt.id);
+    const again = apillion.pickDailyPrompts('2026-12-04');
+
+    assert.equal(first.length, apillion.PROMPTS_PER_DAY);
+    assert.deepEqual(again.map((prompt) => prompt.id), first);
+    assert.notDeepEqual(other, first);
+    assert.ok(again.every((prompt) => !('answers' in prompt)));
+});
+
+test('scoreGuess matches canonical answers and aliases case-and-punctuation-insensitively', () => {
+    const exact = apillion.scoreGuess('noble-gases', 'Helium');
+    assert.deepEqual(exact, { valid: true, tier: 'common', points: 10, canonicalAnswer: 'Helium' });
+
+    assert.equal(apillion.scoreGuess('noble-gases', '  HELIUM.  ').canonicalAnswer, 'Helium');
+    assert.equal(apillion.scoreGuess('noble-gases', 'xe').canonicalAnswer, 'Xenon');
+    assert.equal(apillion.scoreGuess('noble-gases', 'carbon dioxide').valid, false);
+    assert.equal(apillion.scoreGuess('noble-gases', '   ').valid, false);
+    assert.equal(apillion.scoreGuess('not-a-real-prompt', 'helium'), null);
+});
+
+test('scoreGuess tolerates small typos but not short abbreviations or unrelated words', () => {
+    assert.equal(apillion.scoreGuess('noble-gases', 'Helum').canonicalAnswer, 'Helium');
+    assert.equal(apillion.scoreGuess('civil-war-battles', 'Gettysberg').canonicalAnswer, 'Gettysburg');
+    assert.equal(apillion.scoreGuess('noble-gases', 'Helicopter').valid, false);
+    assert.equal(apillion.scoreGuess('noble-gases', 'hw').valid, false);
+});
+
+test('scoreGuess allows up to three edits on long answers and ignores missing spaces', () => {
+    assert.equal(apillion.scoreGuess('cabinet-departments', 'Departmnt of Homland Secrity').canonicalAnswer, 'Department of Homeland Security');
+    assert.equal(apillion.scoreGuess('fundamental-forces', 'Elctromagntsm').canonicalAnswer, 'Electromagnetism');
+    assert.equal(apillion.scoreGuess('data-structures', 'doublylinkedlist').canonicalAnswer, 'Doubly Linked List');
+    assert.equal(apillion.scoreGuess('shakespeare-plays', 'RomeoAndJuliet').canonicalAnswer, 'Romeo and Juliet');
+    assert.equal(apillion.scoreGuess('gas-laws', 'Hess law').valid, false);
+});
+
+test('scoreGuess keeps fuzzy matching away from different real answers', () => {
+    assert.equal(apillion.scoreGuess('continents', 'Austria').valid, false);
+    assert.equal(apillion.scoreGuess('countries-over-100-million', 'Niger').valid, false);
+    assert.equal(apillion.scoreGuess('comp-gov-countries', 'Iraq').valid, false);
+    assert.equal(apillion.scoreGuess('art-movements', 'Neorealism').valid, false);
+    assert.equal(apillion.scoreGuess('music-intervals', 'major fifth').valid, false);
+    assert.equal(apillion.scoreGuess('noble-gases', 'Xelium').valid, false);
+});
+
+test('scoreGuess requires numbers, numerals, and formulas to match exactly', () => {
+    assert.equal(apillion.scoreGuess('bill-of-rights', '11th amendmnt').valid, false);
+    assert.equal(apillion.scoreGuess('bill-of-rights', 'twelfth amendmnt').valid, false);
+    assert.equal(apillion.scoreGuess('bill-of-rights', '10th amendmnt').canonicalAnswer, '10th Amendment');
+    assert.equal(apillion.scoreGuess('strong-acids', 'hno2').valid, false);
+    assert.equal(apillion.scoreGuess('tudor-monarchs', 'Henri VI').valid, false);
+    assert.equal(apillion.scoreGuess('tudor-monarchs', 'Henry VIII').canonicalAnswer, 'Henry VIII');
+});
+
+test('scoreGuess distinguishes symbol-heavy answers', () => {
+    assert.equal(apillion.scoreGuess('big-o-classes', 'O(n!)').canonicalAnswer, 'O(n!)');
+    assert.equal(apillion.scoreGuess('big-o-classes', 'O(n)').canonicalAnswer, 'O(n)');
+    assert.equal(apillion.scoreGuess('programming-languages', 'C++').canonicalAnswer, 'C++');
+    assert.equal(apillion.scoreGuess('programming-languages', 'C#').canonicalAnswer, 'C#');
+    assert.equal(apillion.scoreGuess('programming-languages', 'C').canonicalAnswer, 'C');
+    assert.equal(apillion.scoreGuess('noble-gases', 'Helium!').canonicalAnswer, 'Helium');
 });
 
 test('apillion routes', async (t) => {
@@ -133,87 +134,55 @@ test('apillion routes', async (t) => {
         await new Promise((resolve) => server.close(resolve));
     });
 
-    await t.test('GET /api/apillion/daily returns today\'s prompts without exposing answers', async () => {
+    const guess = (body) => fetch(`${baseUrl}/api/apillion/guess`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(body)
+    });
+
+    await t.test('GET /api/apillion/daily returns today\'s prompts without answers, cached until the day rolls over', async () => {
         const response = await fetch(`${baseUrl}/api/apillion/daily`);
         assert.equal(response.status, 200);
+
+        const maxAge = Number(/max-age=(\d+)/.exec(response.headers.get('cache-control'))?.[1]);
+        assert.ok(maxAge > 0 && maxAge <= 86400);
 
         const data = await response.json();
         assert.equal(data.dateKey, apillion.todayKey());
         assert.equal(data.prompts.length, apillion.PROMPTS_PER_DAY);
-        assert.ok(!('answers' in data.prompts[0]));
+        assert.ok(data.prompts.every((prompt) => !('answers' in prompt)));
     });
 
-    await t.test('POST /api/apillion/guess scores a correct guess and rejects a bad prompt id', async () => {
-        const dateKey = apillion.todayKey();
-        const prompts = apillion.pickDailyPrompts(dateKey);
-        const todaysPrompt = apillion.getPromptById(prompts[0].id);
-        const knownAnswer = todaysPrompt.answers[0];
-
-        const response = await fetch(`${baseUrl}/api/apillion/guess`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ dateKey, promptId: todaysPrompt.id, guess: knownAnswer.canonical })
-        });
-        const data = await response.json();
+    await t.test('GET /api/apillion/prompts returns the whole pool without answers', async () => {
+        const response = await fetch(`${baseUrl}/api/apillion/prompts`);
         assert.equal(response.status, 200);
-        assert.equal(data.valid, true);
-        assert.equal(data.canonicalAnswer, knownAnswer.canonical);
 
-        const badPrompt = await fetch(`${baseUrl}/api/apillion/guess`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ dateKey, promptId: 'not-a-real-prompt', guess: 'anything' })
-        });
-        assert.equal(badPrompt.status, 404);
-
-        const staleDate = await fetch(`${baseUrl}/api/apillion/guess`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ dateKey: '2000-01-01', promptId: 'noble-gases', guess: 'helium' })
-        });
-        assert.equal(staleDate.status, 409);
+        const data = await response.json();
+        assert.equal(data.prompts.length, apillion.PROMPT_POOL.length);
+        assert.ok(data.prompts.every((prompt) => !('answers' in prompt)));
     });
 
-    await t.test('GET /api/apillion/prompts/:promptId/answers reveals the full answer list regardless of today\'s date set', async () => {
+    await t.test('GET /api/apillion/prompts/:promptId/answers reveals the full answer list', async () => {
         const response = await fetch(`${baseUrl}/api/apillion/prompts/noble-gases/answers`);
         assert.equal(response.status, 200);
 
         const data = await response.json();
-        assert.ok(data.answers.length > 0);
-        assert.ok(data.answers.some((answer) => answer.canonical === 'Helium'));
+        assert.ok(data.answers.some((answer) => answer.canonical === 'Helium' && answer.points === 10));
 
         const missing = await fetch(`${baseUrl}/api/apillion/prompts/not-a-real-prompt/answers`);
         assert.equal(missing.status, 404);
     });
 
-    await t.test('GET /api/apillion/infinite/next returns a prompt, honoring exclude', async () => {
-        const response = await fetch(`${baseUrl}/api/apillion/infinite/next?exclude=noble-gases`);
-        assert.equal(response.status, 200);
+    await t.test('POST /api/apillion/guess scores any pool prompt and rejects bad input', async () => {
+        const correct = await guess({ promptId: 'noble-gases', guess: 'helium' });
+        assert.equal(correct.status, 200);
+        assert.equal((await correct.json()).canonicalAnswer, 'Helium');
 
-        const data = await response.json();
-        assert.ok(data.prompt.id);
-        assert.notEqual(data.prompt.id, 'noble-gases');
-        assert.ok(!('answers' in data.prompt));
-    });
+        const wrong = await guess({ promptId: 'noble-gases', guess: 'carbon' });
+        assert.deepEqual(await wrong.json(), { valid: false });
 
-    await t.test('POST /api/apillion/infinite/guess scores without requiring a dateKey and rejects a bad prompt id', async () => {
-        const nobleGases = apillion.getPromptById('noble-gases');
-
-        const response = await fetch(`${baseUrl}/api/apillion/infinite/guess`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ promptId: 'noble-gases', guess: nobleGases.answers[0].canonical })
-        });
-        const data = await response.json();
-        assert.equal(response.status, 200);
-        assert.equal(data.valid, true);
-        assert.equal(data.canonicalAnswer, nobleGases.answers[0].canonical);
-
-        const badPrompt = await fetch(`${baseUrl}/api/apillion/infinite/guess`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ promptId: 'not-a-real-prompt', guess: 'anything' })
-        });
-        assert.equal(badPrompt.status, 404);
+        assert.equal((await guess({ promptId: 'not-a-real-prompt', guess: 'anything' })).status, 404);
+        assert.equal((await guess({ promptId: 'noble-gases', guess: 'x'.repeat(101) })).status, 400);
+        assert.equal((await guess({ promptId: 'noble-gases' })).status, 400);
     });
 });

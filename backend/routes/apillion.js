@@ -3,66 +3,48 @@ const { publicReadLimiter, apillionGuessLimiter } = require('../middleware/rateL
 const apillion = require('../services/apillion');
 
 const router = express.Router();
+const MAX_GUESS_LENGTH = 100;
+const DAY_MS = 24 * 60 * 60 * 1000;
+const STATIC_CACHE = "public, max-age=3600";
+const POOL_BODY = { prompts: apillion.PUBLIC_PROMPTS };
 
 router.get("/api/apillion/daily", publicReadLimiter, (req, res) => {
     const dateKey = apillion.todayKey();
-    const prompts = apillion.pickDailyPrompts(dateKey).map((prompt, index) => apillion.publicPrompt(prompt, index));
+    const secondsLeftToday = Math.ceil((DAY_MS - (Date.now() % DAY_MS)) / 1000);
 
-    res.json({ dateKey, prompts });
+    res.set("Cache-Control", `public, max-age=${secondsLeftToday}`);
+    res.json({ dateKey, prompts: apillion.pickDailyPrompts(dateKey) });
 });
 
-router.post("/api/apillion/guess", apillionGuessLimiter, (req, res) => {
-    const { dateKey, promptId, guess } = req.body || {};
-
-    if (typeof dateKey !== "string" || typeof promptId !== "string" || typeof guess !== "string") {
-        return res.status(400).json({ message: "Invalid request." });
-    }
-
-    if (dateKey !== apillion.todayKey()) {
-        return res.status(409).json({ message: "Today's Dive has changed. Refresh to play today's puzzle." });
-    }
-
-    const prompt = apillion.findPrompt(dateKey, promptId);
-
-    if (!prompt) {
-        return res.status(404).json({ message: "Prompt not found in today's Dive." });
-    }
-
-    const result = apillion.scoreGuess(prompt, guess);
-    res.json(result);
+router.get("/api/apillion/prompts", publicReadLimiter, (req, res) => {
+    res.set("Cache-Control", STATIC_CACHE);
+    res.json(POOL_BODY);
 });
 
 router.get("/api/apillion/prompts/:promptId/answers", publicReadLimiter, (req, res) => {
-    const prompt = apillion.getPromptById(req.params.promptId);
+    const answers = apillion.publicAnswers(req.params.promptId);
 
-    if (!prompt) {
+    if (!answers) {
         return res.status(404).json({ message: "Prompt not found." });
     }
 
-    res.json({ answers: apillion.publicAnswers(prompt) });
+    res.set("Cache-Control", STATIC_CACHE);
+    res.json({ answers });
 });
 
-router.get("/api/apillion/infinite/next", publicReadLimiter, (req, res) => {
-    const excludePromptId = typeof req.query.exclude === "string" ? req.query.exclude : null;
-    const prompt = apillion.getRandomPrompt(excludePromptId);
-
-    res.json({ prompt: apillion.publicPrompt(prompt) });
-});
-
-router.post("/api/apillion/infinite/guess", apillionGuessLimiter, (req, res) => {
+router.post("/api/apillion/guess", apillionGuessLimiter, (req, res) => {
     const { promptId, guess } = req.body || {};
 
-    if (typeof promptId !== "string" || typeof guess !== "string") {
+    if (typeof promptId !== "string" || typeof guess !== "string" || guess.length > MAX_GUESS_LENGTH) {
         return res.status(400).json({ message: "Invalid request." });
     }
 
-    const prompt = apillion.getPromptById(promptId);
+    const result = apillion.scoreGuess(promptId, guess);
 
-    if (!prompt) {
+    if (!result) {
         return res.status(404).json({ message: "Prompt not found." });
     }
 
-    const result = apillion.scoreGuess(prompt, guess);
     res.json(result);
 });
 

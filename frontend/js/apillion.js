@@ -1,39 +1,17 @@
 import { escapeHtml } from './core/dom.js';
 
 const PROMPT_SECONDS = 25;
-const DAILY_STORAGE_KEY = "apillion-progress";
-const INFINITE_BEST_STORAGE_KEY = "apillion-infinite-best";
-const TIER_LABELS = {
-    common: "Common",
-    known: "Known",
-    rare: "Rare",
-    deepcut: "Deep Cut",
-    perfect: "Perfect",
-    miss: "Miss"
-};
-const RANK_THRESHOLDS = [
-    { minScore: 0, name: "AP Score: 1" },
-    { minScore: 140, name: "AP Score: 2" },
-    { minScore: 280, name: "AP Score: 3" },
-    { minScore: 420, name: "AP Score: 4" },
-    { minScore: 560, name: "AP Score: 5" }
-];
+const DAILY_KEY = "apillion-progress";
+const BEST_KEY = "apillion-infinite-best";
+const LOADING = '<p class="apillionloading">Loading...</p>';
+const LOAD_ERROR = '<p class="apillionloading">Unable to load APillion right now.</p>';
+const TIER_LABELS = { common: "Common", known: "Known", rare: "Rare", deepcut: "Deep Cut", perfect: "Perfect" };
 
-function rankForScore(totalScore) {
-    let rank = RANK_THRESHOLDS[0].name;
-
-    for (const tier of RANK_THRESHOLDS) {
-        if (totalScore >= tier.minScore) {
-            rank = tier.name;
-        }
-    }
-
-    return rank;
-}
+let activeRun = null;
 
 function readJson(key) {
     try {
-        return JSON.parse(localStorage.getItem(key) || "null");
+        return JSON.parse(localStorage.getItem(key));
     } catch {
         return null;
     }
@@ -47,383 +25,352 @@ function writeJson(key, value) {
     }
 }
 
-function tierRow(answer) {
-    return `
-        <li class="apillionanswerrow">
-            <span>${escapeHtml(answer.canonical)}</span>
-            <span class="apillionanswertier">${TIER_LABELS[answer.tier] || answer.tier} · ${answer.points}</span>
-        </li>
-    `;
+async function getJson(url) {
+    const response = await fetch(url);
+
+    if (!response.ok) {
+        throw new Error(`API error ${response.status}`);
+    }
+
+    return response.json();
 }
 
-function wireRevealButton(button, list) {
-    button.addEventListener("click", async () => {
-        if (!list.classList.contains("hidden")) {
-            list.classList.add("hidden");
-            return;
-        }
+function cached(load) {
+    let request = null;
 
-        if (!list.dataset.loaded) {
-            try {
-                const response = await fetch(`/api/apillion/prompts/${encodeURIComponent(button.dataset.promptId)}/answers`);
-
-                if (!response.ok) {
-                    throw new Error(`API error ${response.status}`);
-                }
-
-                const data = await response.json();
-                list.innerHTML = data.answers.map(tierRow).join("");
-                list.dataset.loaded = "true";
-            } catch (error) {
-                console.error("Failed to load accepted answers:", error);
-                list.innerHTML = "<li>Unable to load answers right now.</li>";
-            }
-        }
-
-        list.classList.remove("hidden");
-    });
+    return () => (request ??= load().catch((error) => {
+        request = null;
+        throw error;
+    }));
 }
 
-function renderModeTabs(mount, activeMode, onSwitch) {
-    mount.innerHTML = `
-        <div class="apillionmodetabs">
-            <button type="button" class="apillionmodetab${activeMode === "daily" ? " apillionmodetabactive" : ""}" data-mode="daily">Daily Dive</button>
-            <button type="button" class="apillionmodetab${activeMode === "infinite" ? " apillionmodetabactive" : ""}" data-mode="infinite">Infinite Mode</button>
-        </div>
-        <div class="apillioncontent"></div>
-    `;
+const loadDaily = cached(() => getJson("/api/apillion/daily"));
+const loadPool = cached(() => getJson("/api/apillion/prompts"));
 
-    mount.querySelectorAll(".apillionmodetab").forEach((button) => {
-        button.addEventListener("click", () => onSwitch(button.dataset.mode));
-    });
+function startRun() {
+    activeRun?.cancel();
 
-    return mount.querySelector(".apillioncontent");
-}
-
-function renderIntro(container, { bodyText, buttonLabel, onStart }) {
-    container.innerHTML = `
-        <div class="apillionintro">
-            <p class="apillionintrotext">${bodyText}</p>
-            <button type="button" class="authsubmit apillionstart">${escapeHtml(buttonLabel)}</button>
-        </div>
-    `;
-
-    container.querySelector(".apillionstart").addEventListener("click", onStart);
-}
-
-function renderQuestion(container, { prompt, headerLeft, headerRight }, handlers) {
-    container.innerHTML = `
-        <div class="apillionquestion">
-            <div class="apillionquestionheader">
-                <span class="apillionprogress">${escapeHtml(headerLeft)}</span>
-                <span class="apillionscore">${escapeHtml(headerRight)}</span>
-            </div>
-            <div class="apilliontimerbar"><div class="apilliontimerfill"></div></div>
-            <p class="apillioncategory">${escapeHtml(prompt.category)}</p>
-            <p class="apillionprompttext">${escapeHtml(prompt.text)}</p>
-            <form class="apillionform">
-                <input type="text" class="inputs apillioninput" autocomplete="off" placeholder="Your answer" maxlength="80" autofocus>
-                <button type="submit" class="authsubmit">Submit</button>
-            </form>
-            <p class="apillionfeedback hidden" role="alert"></p>
-        </div>
-    `;
-
-    const timerFill = container.querySelector(".apilliontimerfill");
-    const form = container.querySelector(".apillionform");
-    const input = container.querySelector(".apillioninput");
-    const feedback = container.querySelector(".apillionfeedback");
-
-    let remaining = PROMPT_SECONDS;
-    let finished = false;
-    timerFill.style.width = "100%";
-
-    const interval = setInterval(() => {
-        remaining -= 1;
-        timerFill.style.width = `${Math.max(0, (remaining / PROMPT_SECONDS) * 100)}%`;
-
-        if (remaining <= 0) {
-            clearInterval(interval);
-
-            if (finished) {
-                return;
-            }
-
-            finished = true;
-            input.disabled = true;
-            form.querySelector("button").disabled = true;
-            handlers.onTimeout();
+    const timers = new Set();
+    const run = {
+        alive: true,
+        after(ms, callback) {
+            const id = setTimeout(() => {
+                timers.delete(id);
+                callback();
+            }, ms);
+            timers.add(id);
+            return id;
+        },
+        clear(id) {
+            clearTimeout(id);
+            timers.delete(id);
+        },
+        cancel() {
+            run.alive = false;
+            timers.forEach(clearTimeout);
+            timers.clear();
         }
-    }, 1000);
-
-    form.addEventListener("submit", async (event) => {
-        event.preventDefault();
-
-        if (finished) {
-            return;
-        }
-
-        const guess = input.value.trim();
-
-        if (!guess) {
-            return;
-        }
-
-        feedback.classList.add("hidden");
-        input.disabled = true;
-
-        const result = await handlers.onGuess(guess);
-
-        if (finished) {
-            return;
-        }
-
-        if (!result || !result.valid) {
-            input.disabled = false;
-            input.value = "";
-            input.focus();
-            feedback.textContent = "Not a recognized answer — keep trying before time runs out.";
-            feedback.classList.remove("hidden");
-            return;
-        }
-
-        finished = true;
-        clearInterval(interval);
-        feedback.textContent = `${escapeHtml(result.canonicalAnswer)} — ${TIER_LABELS[result.tier] || result.tier} (+${result.points})`;
-        feedback.classList.remove("hidden");
-        form.querySelector("button").disabled = true;
-        handlers.onLocked(result);
-    });
-
-    return () => {
-        finished = true;
-        clearInterval(interval);
     };
+
+    activeRun = run;
+    return run;
 }
 
-function renderDailyRecap(container, { results, totalScore }) {
-    const rank = rankForScore(totalScore);
+function shuffle(items) {
+    const copy = items.slice();
 
-    const rows = results.map((result, index) => `
+    for (let index = copy.length - 1; index > 0; index -= 1) {
+        const swapIndex = Math.floor(Math.random() * (index + 1));
+        [copy[index], copy[swapIndex]] = [copy[swapIndex], copy[index]];
+    }
+
+    return copy;
+}
+
+function resultLabel(result) {
+    return `${escapeHtml(result.canonicalAnswer)} · ${TIER_LABELS[result.tier]} (+${result.points})`;
+}
+
+function recapItem(entry) {
+    return `
         <li class="apillionrecapitem">
             <div class="apillionrecapitemheader">
-                <span class="apillionrecapcategory">${escapeHtml(result.category)}</span>
-                <span class="apillionrecapresult">${result.valid ? `${escapeHtml(result.canonicalAnswer)} · ${TIER_LABELS[result.tier] || result.tier} (+${result.points})` : "Miss (0)"}</span>
+                <span class="apillioncategory">${escapeHtml(entry.category)}</span>
+                <span>${entry.valid ? resultLabel(entry) : "Miss (0)"}</span>
             </div>
-            <p class="apillionrecapprompttext">${escapeHtml(result.text)}</p>
-            <button type="button" class="apillionrevealbutton" data-prompt-id="${escapeHtml(result.promptId)}">See all accepted answers</button>
-            <ul class="apillionanswerlist hidden" data-reveal-list="${index}"></ul>
+            <p class="apillionrecapprompttext">${escapeHtml(entry.text)}</p>
+            <button type="button" class="resetlink apillionrevealbutton" data-prompt-id="${escapeHtml(entry.promptId)}">See all accepted answers</button>
+            <ul class="apillionanswerlist" hidden></ul>
         </li>
-    `).join("");
-
-    container.innerHTML = `
-        <div class="apillionrecap">
-            <p class="apillionrecaptotal">Total score: ${totalScore} — ${escapeHtml(rank)}</p>
-            <p class="apillionrecapnote">Come back tomorrow for a new Dive.</p>
-            <ul class="apillionrecaplist">${rows}</ul>
-        </div>
     `;
-
-    container.querySelectorAll(".apillionrevealbutton").forEach((button, index) => {
-        wireRevealButton(button, container.querySelector(`[data-reveal-list="${index}"]`));
-    });
 }
 
-async function submitGuess(endpoint, body) {
+async function toggleAnswers(button) {
+    const list = button.nextElementSibling;
+
+    if (!list.hidden) {
+        list.hidden = true;
+        return;
+    }
+
+    if (!list.dataset.loaded) {
+        try {
+            const { answers } = await getJson(`/api/apillion/prompts/${encodeURIComponent(button.dataset.promptId)}/answers`);
+            list.innerHTML = answers.map((answer) => `
+                <li class="apillionanswerrow">
+                    <span>${escapeHtml(answer.canonical)}</span>
+                    <span class="apillionanswertier">${TIER_LABELS[answer.tier]} · ${answer.points}</span>
+                </li>
+            `).join("");
+            list.dataset.loaded = "true";
+        } catch {
+            list.innerHTML = "<li>Unable to load answers right now.</li>";
+        }
+    }
+
+    list.hidden = false;
+}
+
+function renderIntro(container, text, label, onStart) {
+    container.innerHTML = `
+        <div class="apillionintro">
+            <p class="apillionintrotext">${text}</p>
+            <button type="button" class="authsubmit">${label}</button>
+        </div>
+    `;
+    container.querySelector("button").addEventListener("click", onStart, { once: true });
+}
+
+async function submitGuess(promptId, guess) {
     try {
-        const response = await fetch(endpoint, {
+        const response = await fetch("/api/apillion/guess", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(body)
+            body: JSON.stringify({ promptId, guess })
         });
-
-        if (!response.ok) {
-            return { valid: false };
-        }
-
-        return await response.json();
-    } catch (error) {
-        console.error("Failed to submit guess:", error);
-        return { valid: false };
+        const data = await response.json();
+        return response.ok ? data : { valid: false, message: data.message };
+    } catch {
+        return { valid: false, message: "Connection problem. Try again." };
     }
 }
 
-async function renderDailyMode(container) {
-    container.innerHTML = "<p class=\"apillionloading\">Loading today's Dive...</p>";
+function renderQuestion(container, run, { prompt, left, right, onDone }) {
+    container.innerHTML = `
+        <div class="apillionquestionheader"><span>${escapeHtml(left)}</span><span>${escapeHtml(right)}</span></div>
+        <div class="apilliontimerbar"><div class="apilliontimerfill" style="animation-duration: ${PROMPT_SECONDS}s"></div></div>
+        <p class="apillioncategory">${escapeHtml(prompt.category)}</p>
+        <p class="apillionprompttext">${escapeHtml(prompt.text)}</p>
+        <form class="apillionform">
+            <input type="text" class="inputs apillioninput" autocomplete="off" placeholder="Your answer" maxlength="80" aria-label="Your answer">
+            <button type="submit" class="authsubmit">Submit</button>
+        </form>
+        <p class="apillionfeedback" role="alert" hidden></p>
+    `;
 
+    const fill = container.querySelector(".apilliontimerfill");
+    const form = container.querySelector("form");
+    const input = form.querySelector("input");
+    const submit = form.querySelector("button");
+    const feedback = container.querySelector(".apillionfeedback");
+    let done = false;
+
+    const finish = () => {
+        done = true;
+        run.clear(timer);
+        input.disabled = true;
+        submit.disabled = true;
+        fill.style.animationPlayState = "paused";
+    };
+
+    const timer = run.after(PROMPT_SECONDS * 1000, () => {
+        finish();
+        onDone(null);
+    });
+
+    form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        const guess = input.value.trim();
+
+        if (done || !guess) {
+            return;
+        }
+
+        input.disabled = true;
+        feedback.hidden = true;
+        const result = await submitGuess(prompt.id, guess);
+
+        if (done || !run.alive) {
+            return;
+        }
+
+        feedback.hidden = false;
+
+        if (!result.valid) {
+            feedback.textContent = result.message || "Not a recognized answer. Keep trying before time runs out.";
+            input.disabled = false;
+            input.value = "";
+            input.focus();
+            return;
+        }
+
+        finish();
+        feedback.textContent = `${result.canonicalAnswer} — ${TIER_LABELS[result.tier]} (+${result.points})`;
+        onDone(result);
+    });
+
+    input.focus();
+}
+
+function renderDailyRecap(container, { results, totalScore }) {
+    container.innerHTML = `
+        <p class="apillionrecaptotal">Total score: ${totalScore} — AP Score: ${Math.min(5, Math.floor(totalScore / 140) + 1)}</p>
+        <p class="apillionrecapnote">Come back tomorrow for a new Dive.</p>
+        <ul class="apillionrecaplist">${results.map(recapItem).join("")}</ul>
+    `;
+}
+
+async function renderDaily(container, run) {
     let daily;
 
     try {
-        const response = await fetch("/api/apillion/daily");
-
-        if (!response.ok) {
-            throw new Error(`API error ${response.status}`);
+        daily = await loadDaily();
+    } catch {
+        if (run.alive) {
+            container.innerHTML = LOAD_ERROR;
         }
+        return;
+    }
 
-        daily = await response.json();
-    } catch (error) {
-        console.error("Failed to load today's Dive:", error);
-        container.innerHTML = "<p class=\"apillionloading\">Unable to load today's Dive right now.</p>";
+    if (!run.alive) {
         return;
     }
 
     const { dateKey, prompts } = daily;
-    const saved = readJson(DAILY_STORAGE_KEY);
+    const saved = readJson(DAILY_KEY);
 
-    if (saved && saved.dateKey === dateKey && saved.completed) {
+    if (saved?.dateKey === dateKey) {
         renderDailyRecap(container, saved);
         return;
     }
 
     const results = [];
-    let scoreSoFar = 0;
+    let totalScore = 0;
 
-    const playPrompt = (promptIndex) => {
-        if (promptIndex >= prompts.length) {
-            const progress = { dateKey, completed: true, results, totalScore: scoreSoFar };
-            writeJson(DAILY_STORAGE_KEY, progress);
-            renderDailyRecap(container, progress);
+    const play = (index) => {
+        if (index === prompts.length) {
+            const record = { dateKey, results, totalScore };
+            writeJson(DAILY_KEY, record);
+            renderDailyRecap(container, record);
             return;
         }
 
-        const prompt = prompts[promptIndex];
+        const prompt = prompts[index];
 
-        renderQuestion(container, {
+        renderQuestion(container, run, {
             prompt,
-            headerLeft: `Prompt ${promptIndex + 1} of ${prompts.length}`,
-            headerRight: `Score: ${scoreSoFar}`
-        }, {
-            onGuess: (guess) => submitGuess("/api/apillion/guess", { dateKey, promptId: prompt.id, guess }),
-            onLocked: (result) => {
-                results.push({
-                    promptId: prompt.id,
-                    category: prompt.category,
-                    text: prompt.text,
-                    valid: true,
-                    tier: result.tier,
-                    points: result.points,
-                    canonicalAnswer: result.canonicalAnswer
-                });
-                scoreSoFar += result.points;
-                setTimeout(() => playPrompt(promptIndex + 1), 1400);
-            },
-            onTimeout: () => {
-                results.push({
-                    promptId: prompt.id,
-                    category: prompt.category,
-                    text: prompt.text,
-                    valid: false,
-                    tier: "miss",
-                    points: 0,
-                    canonicalAnswer: null
-                });
-                setTimeout(() => playPrompt(promptIndex + 1), 1000);
+            left: `Prompt ${index + 1} of ${prompts.length}`,
+            right: `Score: ${totalScore}`,
+            onDone: (result) => {
+                results.push({ promptId: prompt.id, category: prompt.category, text: prompt.text, valid: false, ...result });
+                totalScore += result?.points || 0;
+                run.after(result ? 1400 : 1000, () => play(index + 1));
             }
         });
     };
 
-    renderIntro(container, {
-        bodyText: `Today's Dive (${escapeHtml(dateKey)}) has ${prompts.length} prompts. For each one, name any valid answer — the less obvious your answer, the more points it's worth.`,
-        buttonLabel: "Play today's Dive",
-        onStart: () => playPrompt(0)
-    });
+    renderIntro(
+        container,
+        `Today's Dive (${escapeHtml(dateKey)}) has ${prompts.length} prompts. For each one, name any valid answer — the less obvious your answer, the more points it's worth.`,
+        "Play today's Dive",
+        () => play(0)
+    );
 }
 
-function renderInfiniteGameOver(container, { finalScore, streak, bestScore, lastPrompt, onPlayAgain }) {
-    const isNewBest = finalScore >= bestScore && finalScore > 0;
-
+function renderGameOver(container, { score, streak, best, isNewBest, prompt, onPlayAgain }) {
     container.innerHTML = `
-        <div class="apillionrecap">
-            <p class="apillionrecaptotal">Final score: ${finalScore}${isNewBest ? " — new best!" : ""}</p>
-            <p class="apillionrecapnote">Streak: ${streak} correct in a row · Best score: ${Math.max(finalScore, bestScore)}</p>
-            ${lastPrompt ? `
-                <div class="apillionrecapitem">
-                    <div class="apillionrecapitemheader">
-                        <span class="apillionrecapcategory">${escapeHtml(lastPrompt.category)}</span>
-                        <span class="apillionrecapresult">Miss (0)</span>
-                    </div>
-                    <p class="apillionrecapprompttext">${escapeHtml(lastPrompt.text)}</p>
-                    <button type="button" class="apillionrevealbutton" data-prompt-id="${escapeHtml(lastPrompt.id)}">See all accepted answers</button>
-                    <ul class="apillionanswerlist hidden" data-reveal-list="0"></ul>
-                </div>
-            ` : ""}
-            <button type="button" class="authsubmit apillionstart">Play again</button>
-        </div>
+        <p class="apillionrecaptotal">Final score: ${score}${isNewBest ? " — new best!" : ""}</p>
+        <p class="apillionrecapnote">Streak: ${streak} correct in a row · Best score: ${best}</p>
+        <ul class="apillionrecaplist">${recapItem({ promptId: prompt.id, category: prompt.category, text: prompt.text, valid: false })}</ul>
+        <div class="apillionactions"><button type="button" class="authsubmit">Play again</button></div>
     `;
+    container.querySelector(".apillionactions button").addEventListener("click", onPlayAgain, { once: true });
+}
 
-    const revealButton = container.querySelector(".apillionrevealbutton");
+async function renderInfinite(container, run) {
+    let pool;
 
-    if (revealButton) {
-        wireRevealButton(revealButton, container.querySelector('[data-reveal-list="0"]'));
+    try {
+        ({ prompts: pool } = await loadPool());
+    } catch {
+        if (run.alive) {
+            container.innerHTML = LOAD_ERROR;
+        }
+        return;
     }
 
-    container.querySelector(".apillionstart").addEventListener("click", onPlayAgain);
-}
+    if (!run.alive) {
+        return;
+    }
 
-function renderInfiniteMode(container) {
-    const bestScore = Number(readJson(INFINITE_BEST_STORAGE_KEY)) || 0;
-
-    const startRun = () => {
+    const start = () => {
         let score = 0;
         let streak = 0;
-        let previousPromptId = null;
+        let deck = [];
+        let previous = null;
 
-        const playNext = async () => {
-            let prompt;
+        const next = () => {
+            if (deck.length === 0) {
+                deck = shuffle(pool);
 
-            try {
-                const response = await fetch(`/api/apillion/infinite/next${previousPromptId ? `?exclude=${encodeURIComponent(previousPromptId)}` : ""}`);
-
-                if (!response.ok) {
-                    throw new Error(`API error ${response.status}`);
+                if (deck.at(-1) === previous) {
+                    [deck[0], deck[deck.length - 1]] = [deck[deck.length - 1], deck[0]];
                 }
-
-                prompt = (await response.json()).prompt;
-            } catch (error) {
-                console.error("Failed to load the next infinite-mode prompt:", error);
-                container.innerHTML = "<p class=\"apillionloading\">Unable to load the next prompt right now.</p>";
-                return;
             }
 
-            previousPromptId = prompt.id;
+            const prompt = deck.pop();
+            previous = prompt;
 
-            renderQuestion(container, {
+            renderQuestion(container, run, {
                 prompt,
-                headerLeft: `Round ${streak + 1}`,
-                headerRight: `Score: ${score}`
-            }, {
-                onGuess: (guess) => submitGuess("/api/apillion/infinite/guess", { promptId: prompt.id, guess }),
-                onLocked: (result) => {
-                    score += result.points;
-                    streak += 1;
-                    setTimeout(playNext, 1400);
-                },
-                onTimeout: () => {
-                    if (score > bestScore) {
-                        writeJson(INFINITE_BEST_STORAGE_KEY, score);
+                left: `Round ${streak + 1}`,
+                right: `Score: ${score}`,
+                onDone: (result) => {
+                    if (result) {
+                        score += result.points;
+                        streak += 1;
+                        run.after(1400, next);
+                        return;
                     }
 
-                    setTimeout(() => {
-                        renderInfiniteGameOver(container, {
-                            finalScore: score,
-                            streak,
-                            bestScore,
-                            lastPrompt: prompt,
-                            onPlayAgain: startRun
-                        });
-                    }, 1000);
+                    const previousBest = Number(readJson(BEST_KEY)) || 0;
+                    const isNewBest = score > previousBest;
+
+                    if (isNewBest) {
+                        writeJson(BEST_KEY, score);
+                    }
+
+                    run.after(1000, () => renderGameOver(container, {
+                        score,
+                        streak,
+                        best: Math.max(score, previousBest),
+                        isNewBest,
+                        prompt,
+                        onPlayAgain: start
+                    }));
                 }
             });
         };
 
-        playNext();
+        next();
     };
 
-    renderIntro(container, {
-        bodyText: `Keep answering one prompt after another — the run ends the moment you miss one. Best score so far: ${bestScore}.`,
-        buttonLabel: "Start infinite run",
-        onStart: startRun
-    });
+    renderIntro(
+        container,
+        `Keep answering one prompt after another — the run ends the moment you miss one. Best score so far: ${Number(readJson(BEST_KEY)) || 0}.`,
+        "Start infinite run",
+        start
+    );
 }
 
 function initApillion() {
@@ -433,28 +380,40 @@ function initApillion() {
         return;
     }
 
-    let activeMode = "daily";
+    mount.innerHTML = `
+        <div class="apillionmodetabs">
+            <button type="button" class="apillionmodetab" data-mode="daily">Daily Dive</button>
+            <button type="button" class="apillionmodetab" data-mode="infinite">Infinite Mode</button>
+        </div>
+        <div class="apillioncontent"></div>
+    `;
 
-    const renderActiveMode = (contentContainer) => {
-        if (activeMode === "daily") {
-            renderDailyMode(contentContainer);
-        } else {
-            renderInfiniteMode(contentContainer);
-        }
-    };
+    const tabs = mount.querySelectorAll("[data-mode]");
+    const content = mount.querySelector(".apillioncontent");
+    let mode = null;
 
-    const switchMode = (mode) => {
-        if (mode === activeMode) {
+    const show = (nextMode) => {
+        if (nextMode === mode) {
             return;
         }
 
-        activeMode = mode;
-        const contentContainer = renderModeTabs(mount, activeMode, switchMode);
-        renderActiveMode(contentContainer);
+        mode = nextMode;
+        tabs.forEach((tab) => tab.classList.toggle("apillionmodetabactive", tab.dataset.mode === mode));
+        content.innerHTML = LOADING;
+        (mode === "daily" ? renderDaily : renderInfinite)(content, startRun());
     };
 
-    const contentContainer = renderModeTabs(mount, activeMode, switchMode);
-    renderActiveMode(contentContainer);
+    mount.addEventListener("click", (event) => {
+        const target = event.target.closest("[data-mode], .apillionrevealbutton");
+
+        if (target?.dataset.mode) {
+            show(target.dataset.mode);
+        } else if (target) {
+            toggleAnswers(target);
+        }
+    });
+
+    show("daily");
 }
 
 export { initApillion };

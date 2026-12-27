@@ -1007,12 +1007,14 @@ main.coursebg {
   width: 640px;
 }
 
-.calculatortabs {
+.calculatortabs,
+.apillionmodetabs {
   display: flex;
   border-bottom: 1px solid var(--border);
 }
 
-.calculatortab {
+.calculatortab,
+.apillionmodetab {
   flex: 1;
   padding: 8px 12px;
   background: none;
@@ -1024,11 +1026,13 @@ main.coursebg {
   opacity: 0.7;
 }
 
-.calculatortab + .calculatortab {
+.calculatortab + .calculatortab,
+.apillionmodetab + .apillionmodetab {
   border-left: 1px solid var(--border);
 }
 
-.calculatortabactive {
+.calculatortabactive,
+.apillionmodetabactive {
   background-color: var(--bg);
   opacity: 1;
 }
@@ -2525,32 +2529,6 @@ th {
   border: var(--border-default);
 }
 
-.apillionmodetabs {
-  display: flex;
-  border-bottom: 1px solid var(--border);
-}
-
-.apillionmodetab {
-  flex: 1;
-  padding: 10px 12px;
-  background: none;
-  border: none;
-  color: var(--text);
-  font-family: inherit;
-  font-size: var(--fs-1);
-  cursor: pointer;
-  opacity: 0.7;
-}
-
-.apillionmodetab + .apillionmodetab {
-  border-left: 1px solid var(--border);
-}
-
-.apillionmodetabactive {
-  background-color: var(--bg);
-  opacity: 1;
-}
-
 .apillioncontent {
   padding: var(--space-4);
 }
@@ -2573,15 +2551,23 @@ th {
   font-size: var(--fs-2);
 }
 
-.apillionquestionheader {
+.apillionquestionheader,
+.apillionrecapitemheader,
+.apillionanswerrow {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
+  gap: 4px var(--space-2);
   font-size: var(--fs-1);
+}
+
+.apillionquestionheader,
+.apillionanswertier {
   color: var(--textsec);
 }
 
 .apilliontimerbar {
-  margin-top: var(--space-2);
+  margin: var(--space-2) 0 var(--space-3);
   height: 6px;
   background-color: var(--bg);
   border: var(--border-default);
@@ -2589,13 +2575,19 @@ th {
 
 .apilliontimerfill {
   height: 100%;
-  width: 100%;
   background-color: var(--border-strong);
-  transition: width 1s linear;
+  transform-origin: left;
+  animation: apilliontimer linear forwards;
+}
+
+@keyframes apilliontimer {
+  to {
+    transform: scaleX(0);
+  }
 }
 
 .apillioncategory {
-  margin: var(--space-3) 0 0;
+  margin: 0;
   font-size: var(--fs-1);
   color: var(--textsec);
   text-transform: uppercase;
@@ -2609,21 +2601,18 @@ th {
 
 .apillionform {
   display: flex;
+  flex-wrap: wrap;
   gap: var(--space-2);
   margin-top: var(--space-3);
 }
 
 .apillioninput {
-  flex: 1;
+  flex: 1 1 200px;
 }
 
 .apillionfeedback {
-  margin-top: var(--space-2);
+  margin: var(--space-2) 0 0;
   font-size: var(--fs-2);
-}
-
-.apillionfeedback.hidden {
-  display: none;
 }
 
 .apillionrecaptotal {
@@ -2654,60 +2643,22 @@ th {
   padding: var(--space-2);
 }
 
-.apillionrecapitemheader {
-  display: flex;
-  justify-content: space-between;
-  gap: var(--space-2);
-  font-size: var(--fs-1);
-}
-
-.apillionrecapcategory {
-  color: var(--textsec);
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-}
-
 .apillionrecapprompttext {
-  margin: var(--space-1) 0 0;
-}
-
-.apillionrevealbutton {
-  margin-top: var(--space-1);
-  border: none;
-  background: none;
-  color: var(--textsec);
-  font-family: inherit;
-  font-size: var(--fs-1);
-  text-decoration: underline;
-  cursor: pointer;
-  padding: 0;
+  margin: var(--space-1) 0;
 }
 
 .apillionanswerlist {
   list-style: none;
   margin: var(--space-2) 0 0;
   padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-}
-
-.apillionanswerlist.hidden {
-  display: none;
 }
 
 .apillionanswerrow {
+  margin-bottom: 4px;
+}
+
+.apillionactions {
   display: flex;
-  justify-content: space-between;
-  font-size: var(--fs-1);
-}
-
-.apillionanswertier {
-  color: var(--textsec);
-}
-
-@media (max-width: 600px) {
-  .apillionform {
-    flex-direction: column;
-  }
+  justify-content: center;
+  margin-top: var(--space-4);
 }
